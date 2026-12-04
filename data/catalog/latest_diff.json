@@ -1,12 +1,14 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "source": "live",
-  "model_count": 274,
-  "variant_count": 465,
+  "model_count": 278,
+  "variant_count": 470,
   "diff": {
     "added": [
-      "flint-1.1",
-      "glm-5.4"
+      "ergo",
+      "medgemma2",
+      "molmo3",
+      "qwen4"
     ],
     "removed": []
   }
