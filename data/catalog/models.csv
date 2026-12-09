@@ -1,8 +1,8 @@
 identifier,tag,param_size,required_gb,pulls,capabilities,purposes,description
-llama3.1,llama3.1:8b,8b,5.8,121.7M,tools,general,"Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B and 405B parameter sizes."
-llama3.1,llama3.1:70b,70b,43.0,121.7M,tools,general,"Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B and 405B parameter sizes."
-llama3.1,llama3.1:405b,405b,244.0,121.7M,tools,general,"Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B and 405B parameter sizes."
-nomic-embed-text,nomic-embed-text,default,4.0,100.4M,embedding,embedding,A high-performing open embedding model with a large token context window.
+llama3.1,llama3.1:8b,8b,5.8,121.8M,tools,general,"Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B and 405B parameter sizes."
+llama3.1,llama3.1:70b,70b,43.0,121.8M,tools,general,"Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B and 405B parameter sizes."
+llama3.1,llama3.1:405b,405b,244.0,121.8M,tools,general,"Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B and 405B parameter sizes."
+nomic-embed-text,nomic-embed-text,default,4.0,100.5M,embedding,embedding,A high-performing open embedding model with a large token context window.
 deepseek-r1,deepseek-r1:1.5b,1.5b,1.9,95.8M,tools|thinking,general|reasoning,"DeepSeek-R1 is a family of open reasoning models with performance approaching that of leading models, such as O3 and Gemini 2.5 Pro."
 deepseek-r1,deepseek-r1:7b,7b,5.2,95.8M,tools|thinking,general|reasoning,"DeepSeek-R1 is a family of open reasoning models with performance approaching that of leading models, such as O3 and Gemini 2.5 Pro."
 deepseek-r1,deepseek-r1:8b,8b,5.8,95.8M,tools|thinking,general|reasoning,"DeepSeek-R1 is a family of open reasoning models with performance approaching that of leading models, such as O3 and Gemini 2.5 Pro."
@@ -12,21 +12,21 @@ deepseek-r1,deepseek-r1:70b,70b,43.0,95.8M,tools|thinking,general|reasoning,"Dee
 deepseek-r1,deepseek-r1:671b,671b,403.6,95.8M,tools|thinking,general|reasoning,"DeepSeek-R1 is a family of open reasoning models with performance approaching that of leading models, such as O3 and Gemini 2.5 Pro."
 llama3.2,llama3.2:1b,1b,1.6,89.3M,tools,general,Meta's Llama 3.2 goes small with 1B and 3B models.
 llama3.2,llama3.2:3b,3b,2.8,89.3M,tools,general,Meta's Llama 3.2 goes small with 1B and 3B models.
-qwen2.5,qwen2.5:0.5b,0.5b,1.3,49.3M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
-qwen2.5,qwen2.5:1.5b,1.5b,1.9,49.3M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
-qwen2.5,qwen2.5:3b,3b,2.8,49.3M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
-qwen2.5,qwen2.5:7b,7b,5.2,49.3M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
-qwen2.5,qwen2.5:14b,14b,9.4,49.3M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
-qwen2.5,qwen2.5:32b,32b,20.2,49.3M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
-qwen2.5,qwen2.5:72b,72b,44.2,49.3M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
-qwen3,qwen3:0.6b,0.6b,1.36,46.2M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
-qwen3,qwen3:1.7b,1.7b,2.02,46.2M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
-qwen3,qwen3:4b,4b,3.4,46.2M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
-qwen3,qwen3:8b,8b,5.8,46.2M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
-qwen3,qwen3:14b,14b,9.4,46.2M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
-qwen3,qwen3:30b,30b,19.0,46.2M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
-qwen3,qwen3:32b,32b,20.2,46.2M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
-qwen3,qwen3:235b,235b,142.0,46.2M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
+qwen2.5,qwen2.5:0.5b,0.5b,1.3,49.4M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
+qwen2.5,qwen2.5:1.5b,1.5b,1.9,49.4M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
+qwen2.5,qwen2.5:3b,3b,2.8,49.4M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
+qwen2.5,qwen2.5:7b,7b,5.2,49.4M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
+qwen2.5,qwen2.5:14b,14b,9.4,49.4M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
+qwen2.5,qwen2.5:32b,32b,20.2,49.4M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
+qwen2.5,qwen2.5:72b,72b,44.2,49.4M,tools,general,"Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support."
+qwen3,qwen3:0.6b,0.6b,1.36,46.3M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
+qwen3,qwen3:1.7b,1.7b,2.02,46.3M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
+qwen3,qwen3:4b,4b,3.4,46.3M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
+qwen3,qwen3:8b,8b,5.8,46.3M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
+qwen3,qwen3:14b,14b,9.4,46.3M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
+qwen3,qwen3:30b,30b,19.0,46.3M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
+qwen3,qwen3:32b,32b,20.2,46.3M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
+qwen3,qwen3:235b,235b,142.0,46.3M,tools|thinking,general|reasoning,"Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models."
 gemma3,gemma3:1b,1b,1.6,42.5M,,general,"The current, most capable model that runs on a single GPU. vision 270m"
 gemma3,gemma3:4b,4b,3.4,42.5M,,general,"The current, most capable model that runs on a single GPU. vision 270m"
 gemma3,gemma3:12b,12b,8.2,42.5M,,general,"The current, most capable model that runs on a single GPU. vision 270m"
@@ -35,16 +35,16 @@ gemma2,gemma2:2b,2b,2.2,38.3M,,general,"Google Gemma 2 is a high-performing and 
 gemma2,gemma2:9b,9b,6.4,38.3M,,general,"Google Gemma 2 is a high-performing and efficient model available in three sizes: 2B, 9B, and 27B."
 gemma2,gemma2:27b,27b,17.2,38.3M,,general,"Google Gemma 2 is a high-performing and efficient model available in three sizes: 2B, 9B, and 27B."
 mistral,mistral:7b,7b,5.2,34.4M,tools,general,"The 7B model released by Mistral AI, updated to version 0.3."
-gemma4,gemma4:12b,12b,8.2,30.8M,,coding|general|reasoning,"Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding. vision tools thinking audio cloud e2b e4b"
-gemma4,gemma4:26b,26b,16.6,30.8M,,coding|general|reasoning,"Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding. vision tools thinking audio cloud e2b e4b"
-gemma4,gemma4:31b,31b,19.6,30.8M,,coding|general|reasoning,"Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding. vision tools thinking audio cloud e2b e4b"
-qwen3.5,qwen3.5:0.8b,0.8b,1.48,28.9M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
-qwen3.5,qwen3.5:2b,2b,2.2,28.9M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
-qwen3.5,qwen3.5:4b,4b,3.4,28.9M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
-qwen3.5,qwen3.5:9b,9b,6.4,28.9M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
-qwen3.5,qwen3.5:27b,27b,17.2,28.9M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
-qwen3.5,qwen3.5:35b,35b,22.0,28.9M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
-qwen3.5,qwen3.5:122b,122b,74.2,28.9M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
+gemma4,gemma4:12b,12b,8.2,30.9M,,coding|general|reasoning,"Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding. vision tools thinking audio cloud e2b e4b"
+gemma4,gemma4:26b,26b,16.6,30.9M,,coding|general|reasoning,"Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding. vision tools thinking audio cloud e2b e4b"
+gemma4,gemma4:31b,31b,19.6,30.9M,,coding|general|reasoning,"Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding. vision tools thinking audio cloud e2b e4b"
+qwen3.5,qwen3.5:0.8b,0.8b,1.48,29M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
+qwen3.5,qwen3.5:2b,2b,2.2,29M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
+qwen3.5,qwen3.5:4b,4b,3.4,29M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
+qwen3.5,qwen3.5:9b,9b,6.4,29M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
+qwen3.5,qwen3.5:27b,27b,17.2,29M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
+qwen3.5,qwen3.5:35b,35b,22.0,29M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
+qwen3.5,qwen3.5:122b,122b,74.2,29M,vision|tools|thinking,general|reasoning|vision,Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.
 llama3,llama3:8b,8b,5.8,26.1M,,general,Meta Llama 3: The most capable openly available LLM to date
 llama3,llama3:70b,70b,43.0,26.1M,,general,Meta Llama 3: The most capable openly available LLM to date
 qwen2.5-coder,qwen2.5-coder:0.5b,0.5b,1.3,25M,tools,coding|general|reasoning,"The latest series of Code-Specific Qwen models, with significant improvements in code generation, code reasoning, and code fixing."
@@ -55,7 +55,7 @@ qwen2.5-coder,qwen2.5-coder:14b,14b,9.4,25M,tools,coding|general|reasoning,"The 
 qwen2.5-coder,qwen2.5-coder:32b,32b,20.2,25M,tools,coding|general|reasoning,"The latest series of Code-Specific Qwen models, with significant improvements in code generation, code reasoning, and code fixing."
 phi3,phi3:3.8b,3.8b,3.28,18.5M,,general,Phi-3 is a family of lightweight 3B (Mini) and 14B (Medium) state-of-the-art open models by Microsoft.
 phi3,phi3:14b,14b,9.4,18.5M,,general,Phi-3 is a family of lightweight 3B (Mini) and 14B (Medium) state-of-the-art open models by Microsoft.
-mxbai-embed-large,mxbai-embed-large,default,4.0,17.8M,,embedding,State-of-the-art large embedding model from mixedbread.ai embedding 335m
+mxbai-embed-large,mxbai-embed-large,default,4.0,17.9M,,embedding,State-of-the-art large embedding model from mixedbread.ai embedding 335m
 gpt-oss,gpt-oss:20b,20b,13.0,16.4M,tools|thinking|cloud,general|reasoning,"OpenAI’s open-weight models designed for powerful reasoning, agentic tasks, and versatile developer use cases."
 gpt-oss,gpt-oss:120b,120b,73.0,16.4M,tools|thinking|cloud,general|reasoning,"OpenAI’s open-weight models designed for powerful reasoning, agentic tasks, and versatile developer use cases."
 llava,llava:7b,7b,5.2,15.5M,vision,general|vision,🌋 LLaVA is a novel end-to-end trained large multimodal model that combines a vision encoder and Vicuna for general-purpose visual and language understanding. Updated to version 1.6.
@@ -101,7 +101,7 @@ qwen2,qwen2:0.5b,0.5b,1.3,6.4M,tools,general,Qwen2 is a new series of large lang
 qwen2,qwen2:1.5b,1.5b,1.9,6.4M,tools,general,Qwen2 is a new series of large language models from Alibaba group
 qwen2,qwen2:7b,7b,5.2,6.4M,tools,general,Qwen2 is a new series of large language models from Alibaba group
 qwen2,qwen2:72b,72b,44.2,6.4M,tools,general,Qwen2 is a new series of large language models from Alibaba group
-minicpm-v,minicpm-v:8b,8b,5.8,5.8M,vision,general|vision,A series of multimodal LLMs (MLLMs) designed for vision-language understanding.
+minicpm-v,minicpm-v:8b,8b,5.8,5.9M,vision,general|vision,A series of multimodal LLMs (MLLMs) designed for vision-language understanding.
 mistral-nemo,mistral-nemo:12b,12b,8.2,5.8M,tools,general,"A state-of-the-art 12B model with 128k context length, built by Mistral AI in collaboration with NVIDIA."
 llama3.2-vision,llama3.2-vision:11b,11b,7.6,5.7M,vision,general|reasoning|vision,Llama 3.2 Vision is a collection of instruction-tuned image reasoning generative models in 11B and 90B sizes.
 llama3.2-vision,llama3.2-vision:90b,90b,55.0,5.7M,vision,general|reasoning|vision,Llama 3.2 Vision is a collection of instruction-tuned image reasoning generative models in 11B and 90B sizes.
@@ -141,7 +141,7 @@ translategemma,translategemma:12b,12b,8.2,3M,vision,general|vision,"A new collec
 translategemma,translategemma:27b,27b,17.2,3M,vision,general|vision,"A new collection of open translation models built on Gemma 3, helping people communicate across 55 languages."
 mixtral,mixtral:8x7b,8x7b,34.6,3M,tools,general,A set of Mixture of Experts (MoE) model with open weights by Mistral AI in 8x7b and 8x22b parameter sizes.
 mixtral,mixtral:8x22b,8x22b,106.6,3M,tools,general,A set of Mixture of Experts (MoE) model with open weights by Mistral AI in 8x7b and 8x22b parameter sizes.
-devstral-small-2,devstral-small-2:24b,24b,15.4,2.9M,vision|tools,coding|general|vision,"24B model that excels at using tools to explore codebases, editing multiple files and power software engineering agents."
+devstral-small-2,devstral-small-2:24b,24b,15.4,3M,vision|tools,coding|general|vision,"24B model that excels at using tools to explore codebases, editing multiple files and power software engineering agents."
 llama2-uncensored,llama2-uncensored:7b,7b,5.2,2.8M,,general,Uncensored Llama 2 model by George Sung and Jarrad Hope.
 llama2-uncensored,llama2-uncensored:70b,70b,43.0,2.8M,,general,Uncensored Llama 2 model by George Sung and Jarrad Hope.
 falcon3,falcon3:1b,1b,1.6,2.7M,,coding|general,"A family of efficient AI models under 10B parameters performant in science, math, and coding through innovative training techniques."
@@ -150,7 +150,7 @@ falcon3,falcon3:7b,7b,5.2,2.7M,,coding|general,"A family of efficient AI models 
 falcon3,falcon3:10b,10b,7.0,2.7M,,coding|general,"A family of efficient AI models under 10B parameters performant in science, math, and coding through innovative training techniques."
 gemma3n,gemma3n,default,4.0,2.6M,,general,"Gemma 3n models are designed for efficient execution on everyday devices such as laptops, tablets or phones. vision e2b e4b"
 mistral-small3.2,mistral-small3.2:24b,24b,15.4,2.6M,vision|tools,general|vision,"An update to Mistral Small that improves on function calling, instruction following, and less repetition errors."
-smollm,smollm:1.7b,1.7b,2.02,2.5M,,general,"🪐 A family of small models with 135M, 360M, and 1.7B parameters, trained on a new high-quality dataset. 135m 360m"
+smollm,smollm:1.7b,1.7b,2.02,2.6M,,general,"🪐 A family of small models with 135M, 360M, and 1.7B parameters, trained on a new high-quality dataset. 135m 360m"
 sqlcoder,sqlcoder:7b,7b,5.2,2.5M,,coding|general,SQLCoder is a code completion model fined-tuned on StarCoder for SQL generation tasks
 sqlcoder,sqlcoder:15b,15b,10.0,2.5M,,coding|general,SQLCoder is a code completion model fined-tuned on StarCoder for SQL generation tasks
 llava-llama3,llava-llama3:8b,8b,5.8,2.4M,vision,general|vision,A LLaVA model fine-tuned from Llama 3 Instruct with better scores in several benchmarks.
@@ -174,9 +174,9 @@ dolphin-mixtral,dolphin-mixtral:8x7b,8x7b,34.6,2M,,coding|general,"Uncensored, 8
 dolphin-mixtral,dolphin-mixtral:8x22b,8x22b,106.6,2M,,coding|general,"Uncensored, 8x7b and 8x22b fine-tuned models based on the Mixtral mixture of experts models that excels at coding tasks. Created by Eric Hartford."
 openhermes,openhermes,default,4.0,2M,,general,OpenHermes 2.5 is a 7B model fine-tuned by Teknium on Mistral with fully open datasets.
 dolphin-mistral,dolphin-mistral:7b,7b,5.2,2M,,coding|general,The uncensored Dolphin model based on Mistral that excels at coding tasks. Updated to version 2.8.
+phi4-mini,phi4-mini:3.8b,3.8b,3.28,2M,tools,general|reasoning,"Phi-4-mini brings significant enhancements in multilingual support, reasoning, and mathematics, and now, the long-awaited function calling feature is finally supported."
 llama4,llama4:16x17b,16x17b,164.2,2M,vision|tools,general|vision,Meta's latest collection of multimodal models.
 llama4,llama4:128x17b,128x17b,1306.6,2M,vision|tools,general|vision,Meta's latest collection of multimodal models.
-phi4-mini,phi4-mini:3.8b,3.8b,3.28,2M,tools,general|reasoning,"Phi-4-mini brings significant enhancements in multilingual support, reasoning, and mathematics, and now, the long-awaited function calling feature is finally supported."
 hermes3,hermes3:3b,3b,2.8,1.9M,tools,general,Hermes 3 is the latest version of the flagship Hermes series of LLMs by Nous Research
 hermes3,hermes3:8b,8b,5.8,1.9M,tools,general,Hermes 3 is the latest version of the flagship Hermes series of LLMs by Nous Research
 hermes3,hermes3:70b,70b,43.0,1.9M,tools,general,Hermes 3 is the latest version of the flagship Hermes series of LLMs by Nous Research
@@ -202,12 +202,12 @@ magistral,magistral:24b,24b,15.4,1.5M,tools|thinking,general|reasoning,"Magistra
 nomic-embed-text-v2-moe,nomic-embed-text-v2-moe,default,4.0,1.5M,embedding,embedding,nomic-embed-text-v2-moe is a multilingual MoE text embedding model that excels at multilingual retrieval.
 openchat,openchat:7b,7b,5.2,1.4M,,general,"A family of open-source models trained on a wide variety of data, surpassing ChatGPT on various benchmarks. Updated to version 3.5-0106."
 codestral,codestral:22b,22b,14.2,1.4M,,coding|general,Codestral is Mistral AI’s first-ever code model designed for code generation tasks.
-vicuna,vicuna:7b,7b,5.2,1.4M,,general,General use chat model based on Llama and Llama 2 with 2K to 16K context sizes.
-vicuna,vicuna:13b,13b,8.8,1.4M,,general,General use chat model based on Llama and Llama 2 with 2K to 16K context sizes.
-vicuna,vicuna:33b,33b,20.8,1.4M,,general,General use chat model based on Llama and Llama 2 with 2K to 16K context sizes.
 falcon,falcon:7b,7b,5.2,1.4M,,general,"A large language model built by the Technology Innovation Institute (TII) for use in summarization, text generation, and chat bots."
 falcon,falcon:40b,40b,25.0,1.4M,,general,"A large language model built by the Technology Innovation Institute (TII) for use in summarization, text generation, and chat bots."
 falcon,falcon:180b,180b,109.0,1.4M,,general,"A large language model built by the Technology Innovation Institute (TII) for use in summarization, text generation, and chat bots."
+vicuna,vicuna:7b,7b,5.2,1.4M,,general,General use chat model based on Llama and Llama 2 with 2K to 16K context sizes.
+vicuna,vicuna:13b,13b,8.8,1.4M,,general,General use chat model based on Llama and Llama 2 with 2K to 16K context sizes.
+vicuna,vicuna:33b,33b,20.8,1.4M,,general,General use chat model based on Llama and Llama 2 with 2K to 16K context sizes.
 mistral-large,mistral-large:123b,123b,74.8,1.4M,tools,coding|general|reasoning,"Mistral Large 2 is Mistral's new flagship model that is significantly more capable in code generation, mathematics, and reasoning with 128k context window and support for dozens of languages."
 wizard-vicuna-uncensored,wizard-vicuna-uncensored:7b,7b,5.2,1.4M,,general,"Wizard Vicuna Uncensored is a 7B, 13B, and 30B parameter model based on Llama 2 uncensored by Eric Hartford."
 wizard-vicuna-uncensored,wizard-vicuna-uncensored:13b,13b,8.8,1.4M,,general,"Wizard Vicuna Uncensored is a 7B, 13B, and 30B parameter model based on Llama 2 uncensored by Eric Hartford."
@@ -272,8 +272,8 @@ llama3-chatqa,llama3-chatqa:8b,8b,5.8,1.1M,,general,A model from NVIDIA based on
 llama3-chatqa,llama3-chatqa:70b,70b,43.0,1.1M,,general,A model from NVIDIA based on Llama 3 that excels at conversational question answering (QA) and retrieval-augmented generation (RAG).
 yarn-llama2,yarn-llama2:7b,7b,5.2,1.1M,,general,An extension of Llama 2 that supports a context of up to 128k tokens.
 yarn-llama2,yarn-llama2:13b,13b,8.8,1.1M,,general,An extension of Llama 2 that supports a context of up to 128k tokens.
-granite3.2-vision,granite3.2-vision:2b,2b,2.2,1.1M,vision|tools,general|vision,"A compact and efficient vision-language model, specifically designed for visual document understanding, enabling automated content extraction from tables, charts, infographics, plots, diagrams, and more."
 mistral-small3.1,mistral-small3.1:24b,24b,15.4,1.1M,vision|tools,general|vision,"Building upon Mistral Small 3, Mistral Small 3.1 (2503) adds state-of-the-art vision understanding and enhances long context capabilities up to 128k tokens without compromising text performance."
+granite3.2-vision,granite3.2-vision:2b,2b,2.2,1.1M,vision|tools,general|vision,"A compact and efficient vision-language model, specifically designed for visual document understanding, enabling automated content extraction from tables, charts, infographics, plots, diagrams, and more."
 llama3-gradient,llama3-gradient:8b,8b,5.8,1.1M,,general,This model extends LLama-3 8B's context length from 8k to over 1m tokens.
 llama3-gradient,llama3-gradient:70b,70b,43.0,1.1M,,general,This model extends LLama-3 8B's context length from 8k to over 1m tokens.
 llama3-groq-tool-use,llama3-groq-tool-use:8b,8b,5.8,1.1M,tools,general,A series of models from Groq that represent a significant advancement in open-source AI capabilities for tool use/function calling.
@@ -298,174 +298,174 @@ deepcoder,deepcoder:1.5b,1.5b,1.9,1M,,coding|general|reasoning,"DeepCoder is a f
 deepcoder,deepcoder:14b,14b,9.4,1M,,coding|general|reasoning,"DeepCoder is a fully open-Source 14B coder model at O3-mini level, with a 1.5B version also available."
 reader-lm,reader-lm:0.5b,0.5b,1.3,1M,,general,"A series of models that convert HTML content to Markdown content, which is useful for content conversion tasks."
 reader-lm,reader-lm:1.5b,1.5b,1.9,1M,,general,"A series of models that convert HTML content to Markdown content, which is useful for content conversion tasks."
-paraphrase-multilingual,paraphrase-multilingual,default,4.0,986.4K,,general,Sentence-transformers model that can be used for tasks like clustering or semantic search. embedding 278m
-llama-pro,llama-pro,default,4.0,980.6K,,general,"An expansion of Llama 2 that specializes in integrating both general language understanding and domain-specific knowledge, particularly in programming and mathematics."
-nemotron-3.5-lightning,nemotron-3.5-lightning:30b,30b,19.0,978.9K,tools|thinking,general|reasoning,NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for always-on agents.
-yarn-mistral,yarn-mistral:7b,7b,5.2,964K,,general,An extension of Mistral to support context windows of 64K or 128K.
-nexusraven,nexusraven:13b,13b,8.8,957.8K,,general,Nexus Raven is a 13B instruction tuned model for function calling tasks.
-meditron,meditron:7b,7b,5.2,957.6K,,general,Open-source medical large language model adapted from Llama 2 to the medical domain.
-meditron,meditron:70b,70b,43.0,957.6K,,general,Open-source medical large language model adapted from Llama 2 to the medical domain.
-bakllava,bakllava:7b,7b,5.2,944.9K,vision,general|vision,BakLLaVA is a multimodal model consisting of the Mistral 7B base model augmented with the LLaVA architecture.
-command-r-plus,command-r-plus:104b,104b,63.4,864.8K,tools,general,"Command R+ is a powerful, scalable large language model purpose-built to excel at real-world enterprise use cases."
-ornith,ornith:9b,9b,6.4,848.7K,tools|thinking,coding|general|reasoning,A self-improving family of open-source models for agentic coding
-ornith,ornith:35b,35b,22.0,848.7K,tools|thinking,coding|general|reasoning,A self-improving family of open-source models for agentic coding
-exaone-deep,exaone-deep:2.4b,2.4b,2.44,815.2K,,coding|general|reasoning,"EXAONE Deep exhibits superior capabilities in various reasoning tasks including math and coding benchmarks, ranging from 2.4B to 32B parameters developed and released by LG AI Research."
-exaone-deep,exaone-deep:7.8b,7.8b,5.68,815.2K,,coding|general|reasoning,"EXAONE Deep exhibits superior capabilities in various reasoning tasks including math and coding benchmarks, ranging from 2.4B to 32B parameters developed and released by LG AI Research."
-exaone-deep,exaone-deep:32b,32b,20.2,815.2K,,coding|general|reasoning,"EXAONE Deep exhibits superior capabilities in various reasoning tasks including math and coding benchmarks, ranging from 2.4B to 32B parameters developed and released by LG AI Research."
-nemotron3,nemotron3:33b,33b,20.8,793.2K,vision|tools|thinking|audio,audio|general|reasoning|vision,"NVIDIA Nemotron 3 Nano Omni is a multimodal large language model that unifies video, audio, image, and text understanding to support enterprise-grade Q&A, summarization, transcription, and document intelligence workflows."
-deepseek-v3.1,deepseek-v3.1:671b,671b,403.6,774.2K,tools|thinking,general|reasoning,DeepSeek-V3.1-Terminus is a hybrid model that supports both thinking mode and non-thinking mode.
-tinydolphin,tinydolphin:1.1b,1.1b,1.66,772.7K,,general,An experimental 1.1B parameter model trained on the new Dolphin 2.8 dataset by Eric Hartford and based on TinyLlama.
-medllama2,medllama2:7b,7b,5.2,766.6K,,general,Fine-tuned Llama 2 model to answer medical questions based on an open source medical dataset.
-nemotron-mini,nemotron-mini:4b,4b,3.4,762.1K,tools,general,"A commercial-friendly small language model by NVIDIA optimized for roleplay, RAG QA, and function calling."
-deepseek-ocr,deepseek-ocr:3b,3b,2.8,739.2K,vision,general|vision,DeepSeek-OCR is a vision-language model that can perform token-efficient OCR.
-granite4.1,granite4.1:3b,3b,2.8,737.5K,tools,coding|general,"IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, and structured JSON output. Released under Apache 2.0 license."
-granite4.1,granite4.1:8b,8b,5.8,737.5K,tools,coding|general,"IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, and structured JSON output. Released under Apache 2.0 license."
-granite4.1,granite4.1:30b,30b,19.0,737.5K,tools,coding|general,"IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, and structured JSON output. Released under Apache 2.0 license."
-codegeex4,codegeex4:9b,9b,6.4,733.3K,,coding|general,"A versatile model for AI software development scenarios, including code completion."
-opencoder,opencoder:1.5b,1.5b,1.9,721.3K,,coding|general,"OpenCoder is an open and reproducible code LLM family which includes 1.5B and 8B models, supporting chat in English and Chinese languages."
-opencoder,opencoder:8b,8b,5.8,721.3K,,coding|general,"OpenCoder is an open and reproducible code LLM family which includes 1.5B and 8B models, supporting chat in English and Chinese languages."
-qwen4,qwen4,default,4.0,699.1K,vision|tools|thinking,coding|general|reasoning|vision,"Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks."
-wizardlm-uncensored,wizardlm-uncensored:13b,13b,8.8,688.4K,,general,Uncensored version of Wizard LM model
-nemotron,nemotron:70b,70b,43.0,667.4K,tools,general,Llama-3.1-Nemotron-70B-Instruct is a large language model customized by NVIDIA to improve the helpfulness of LLM generated responses to user queries.
-reflection,reflection:70b,70b,43.0,653K,,general|reasoning,A high-performing model trained with a new technique called Reflection-tuning that teaches a LLM to detect mistakes in its reasoning and correct course.
-exaone3.5,exaone3.5:2.4b,2.4b,2.44,646.9K,,general,"EXAONE 3.5 is a collection of instruction-tuned bilingual (English and Korean) generative models ranging from 2.4B to 32B parameters, developed and released by LG AI Research."
-exaone3.5,exaone3.5:7.8b,7.8b,5.68,646.9K,,general,"EXAONE 3.5 is a collection of instruction-tuned bilingual (English and Korean) generative models ranging from 2.4B to 32B parameters, developed and released by LG AI Research."
-exaone3.5,exaone3.5:32b,32b,20.2,646.9K,,general,"EXAONE 3.5 is a collection of instruction-tuned bilingual (English and Korean) generative models ranging from 2.4B to 32B parameters, developed and released by LG AI Research."
-codeup,codeup:13b,13b,8.8,636.1K,,coding|general,Great code generation model based on Llama2.
-qwen3-next,qwen3-next:80b,80b,49.0,634.2K,tools|thinking,general|reasoning,The first installment in the Qwen3-Next series with strong performance in terms of both parameter efficiency and inference speed.
-athene-v2,athene-v2:72b,72b,44.2,630K,tools,coding|general,"Athene-V2 is a 72B parameter model which excels at code completion, mathematics, and log extraction tasks."
-nous-hermes2-mixtral,nous-hermes2-mixtral:8x7b,8x7b,34.6,629.4K,,general,"The Nous Hermes 2 model from Nous Research, now trained over Mixtral."
-nuextract,nuextract:3.8b,3.8b,3.28,609.8K,,general,"A 3.8B model fine-tuned on a private high-quality synthetic dataset for information extraction, based on Phi-3."
-everythinglm,everythinglm:13b,13b,8.8,609.1K,,general,Uncensored Llama2 based model with support for a 16K context window.
-megadolphin,megadolphin:120b,120b,73.0,607.6K,,general,MegaDolphin-2.2-120b is a transformation of Dolphin-2.2-70b created by interleaving the model with itself.
-mathstral,mathstral:7b,7b,5.2,604.2K,,general|reasoning,MathΣtral: a 7B model designed for math reasoning and scientific discovery by Mistral AI.
-solar-pro,solar-pro:22b,22b,14.2,599.9K,,general,Solar Pro Preview: an advanced large language model (LLM) with 22 billion parameters designed to fit into a single GPU
-magicoder,magicoder:7b,7b,5.2,595.6K,,coding|general,"🎩 Magicoder is a family of 7B parameter models trained on 75K synthetic instruction data using OSS-Instruct, a novel approach to enlightening LLMs with open-source code snippets."
-notus,notus:7b,7b,5.2,582.7K,,general,A 7B chat model fine-tuned with high-quality data and based on Zephyr.
-stablelm-zephyr,stablelm-zephyr:3b,3b,2.8,582.6K,,general,"A lightweight chat model allowing accurate, and responsive output without requiring high-end hardware."
-falcon2,falcon2:11b,11b,7.6,578.9K,,general,Falcon2 is an 11B parameters causal decoder-only model built by TII and trained over 5T tokens.
-notux,notux:8x7b,8x7b,34.6,577.7K,,general,"A top-performing mixture of experts model, fine-tuned with high-quality data."
-ornith-1.5,ornith-1.5:9b,9b,6.4,574.4K,vision|tools|thinking,general|reasoning|vision,"Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement."
-ornith-1.5,ornith-1.5:35b,35b,22.0,574.4K,vision|tools|thinking,general|reasoning|vision,"Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement."
-ornith-1.5,ornith-1.5:122b,122b,74.2,574.4K,vision|tools|thinking,general|reasoning|vision,"Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement."
-ornith-1.5,ornith-1.5:397b,397b,239.2,574.4K,vision|tools|thinking,general|reasoning|vision,"Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement."
-bespoke-minicheck,bespoke-minicheck:7b,7b,5.2,572.6K,,general,A state-of-the-art fact-checking model developed by Bespoke Labs.
-duckdb-nsql,duckdb-nsql:7b,7b,5.2,567.1K,,coding|general,7B parameter text-to-SQL model made by MotherDuck and Numbers Station.
-firefunction-v2,firefunction-v2:70b,70b,43.0,562.3K,tools,general,"An open weights function calling model based on Llama 3, competitive with GPT-4o function calling capabilities."
-mistrallite,mistrallite:7b,7b,5.2,561.1K,,general,MistralLite is a fine-tuned model based on Mistral with enhanced capabilities of processing long contexts.
-minimax-m3,minimax-m3,default,4.0,556.9K,vision|tools|thinking|cloud,coding|general|reasoning|vision,MiniMax M3: Coding & Agentic Frontier. 1M context window. Native Multimodality.
-wizard-vicuna,wizard-vicuna:13b,13b,8.8,554.3K,,general,Wizard Vicuna is a 13B parameter model based on Llama 2 trained by MelodysDreamj.
-rnj-1,rnj-1:8b,8b,5.8,553.1K,tools,coding|general,"Rnj-1 is a family of 8B parameter open-weight, dense models trained from scratch by Essential AI, optimized for code and STEM with capabilities on par with SOTA open-weight models."
-deepseek-v4-pro,deepseek-v4-pro,default,4.0,549.9K,tools|thinking|cloud,general|reasoning,DeepSeek-V4-Pro is a frontier Mixture-of-Experts model with a large context window and three reasoning modes.
-open-orca-platypus2,open-orca-platypus2:13b,13b,8.8,546.7K,,coding|general,Merge of the Open Orca OpenChat model and the Garage-bAInd Platypus 2 model. Designed for chat and code generation.
-codebooga,codebooga:34b,34b,21.4,539K,,coding|general,A high-performing code instruct model created by merging two existing code models.
-kimi-k2.6,kimi-k2.6,default,4.0,537K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"Kimi K2.6 is an open-source, native multimodal agentic model that advances practical capabilities in long-horizon coding, coding-driven design, proactive autonomous execution, and swarm-based task orchestration."
-goliath,goliath,default,4.0,530.2K,,general,A language model created by combining two fine-tuned Llama 2 70B models into one.
-snowflake-arctic-embed2,snowflake-arctic-embed2,default,4.0,527.7K,,embedding,Snowflake's frontier embedding model. Arctic Embed 2.0 adds multilingual support without sacrificing English performance or scalability. embedding 568m
-medgemma,medgemma:4b,4b,3.4,519.6K,vision,general|vision,MedGemma is a collection of Gemma 3 variants that are trained for performance on medical text and image comprehension.
-medgemma,medgemma:27b,27b,17.2,519.6K,vision,general|vision,MedGemma is a collection of Gemma 3 variants that are trained for performance on medical text and image comprehension.
-muse-glimmer,muse-glimmer:30b,30b,19.0,510.4K,vision|tools|thinking,general|reasoning|vision,"Meta's latest open model built for always-on local agents. 30B parameters, licensed under Apache 2.0 and runs on a single GPU — tuned for tool use, long tasks, and failure recovery."
-olmo-3,olmo-3:7b,7b,5.2,508.3K,tools|thinking,general|reasoning,Olmo is a series of Open language models designed to enable the science of language models. These models are pre-trained on the Dolma 3 dataset and post-trained on the Dolci datasets.
-olmo-3,olmo-3:32b,32b,20.2,508.3K,tools|thinking,general|reasoning,Olmo is a series of Open language models designed to enable the science of language models. These models are pre-trained on the Dolma 3 dataset and post-trained on the Dolci datasets.
-granite3.2,granite3.2:2b,2b,2.2,501K,tools,general,Granite-3.2 is a family of long-context AI models from IBM Granite fine-tuned for thinking capabilities.
-granite3.2,granite3.2:8b,8b,5.8,501K,tools,general,Granite-3.2 is a family of long-context AI models from IBM Granite fine-tuned for thinking capabilities.
-granite-embedding,granite-embedding,default,4.0,464.7K,,embedding,"The IBM Granite Embedding 30M and 278M models models are text-only dense biencoder embedding models, with 30M available in English only and 278M serving multilingual use cases. embedding 30m 278m"
-glm-5.3,glm-5.3,default,4.0,464.1K,tools|thinking|cloud,coding|general|reasoning,"Z.ai's flagship model and the most capable open-weights model for coding, with major gains on long-horizon agentic tasks."
-sailor2,sailor2:1b,1b,1.6,456.2K,,general,"Sailor2 are multilingual language models made for South-East Asia. Available in 1B, 8B, and 20B parameter sizes."
-sailor2,sailor2:8b,8b,5.8,456.2K,,general,"Sailor2 are multilingual language models made for South-East Asia. Available in 1B, 8B, and 20B parameter sizes."
-sailor2,sailor2:20b,20b,13.0,456.2K,,general,"Sailor2 are multilingual language models made for South-East Asia. Available in 1B, 8B, and 20B parameter sizes."
-mistral-medium-3.5,mistral-medium-3.5:128b,128b,77.8,455.2K,vision|tools|thinking,coding|general|reasoning|vision,"Mistral Medium 3.5 is the first flagship model of Mistral AI that merged instruction-following, reasoning, and coding in a single set of 128B weights."
-r1-1776,r1-1776:70b,70b,43.0,448.8K,,general|reasoning,"A version of the DeepSeek-R1 model that has been post trained to provide unbiased, accurate, and factual information by Perplexity."
-r1-1776,r1-1776:671b,671b,403.6,448.8K,,general|reasoning,"A version of the DeepSeek-R1 model that has been post trained to provide unbiased, accurate, and factual information by Perplexity."
-tulu3,tulu3:8b,8b,5.8,444.2K,,coding|general,"Tülu 3 is a leading instruction following model family, offering fully open-source data, code, and recipes by the The Allen Institute for AI."
-tulu3,tulu3:70b,70b,43.0,444.2K,,coding|general,"Tülu 3 is a leading instruction following model family, offering fully open-source data, code, and recipes by the The Allen Institute for AI."
-lfm2.5,lfm2.5:8b,8b,5.8,438.5K,tools|thinking,general|reasoning,"LFM2.5-8B-A1B, an edge model built for fast, reliable tool calling on consumer hardware."
-lfm2.5,lfm2.5:24b,24b,15.4,438.5K,tools|thinking,general|reasoning,"LFM2.5-8B-A1B, an edge model built for fast, reliable tool calling on consumer hardware."
-dbrx,dbrx:132b,132b,80.2,400.4K,,general,"DBRX is an open, general-purpose LLM created by Databricks."
-devstral-2,devstral-2:123b,123b,74.8,399.7K,tools,coding|general,"123B model that excels at using tools to explore codebases, editing multiple files and power software engineering agents."
-glm-5.2,glm-5.2,default,4.0,397.2K,tools|thinking|cloud,general|reasoning,GLM-5.2 is Z.ai’s flagship model for the era of long-horizon tasks.
-granite4.2,granite4.2:3b,3b,2.8,382.7K,,coding|general,"IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, thinking and structured JSON output. Released under Apache 2.0 license."
-granite4.2,granite4.2:8b,8b,5.8,382.7K,,coding|general,"IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, thinking and structured JSON output. Released under Apache 2.0 license."
-granite4.2,granite4.2:30b,30b,19.0,382.7K,,coding|general,"IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, thinking and structured JSON output. Released under Apache 2.0 license."
-inkling-2-mini,inkling-2-mini,default,4.0,373.5K,vision|tools|thinking,general|reasoning|vision,"Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token."
-command-r7b,command-r7b:7b,7b,5.2,372.1K,tools,general,"The smallest model in Cohere's R series delivers top-tier speed, efficiency, and quality to build powerful AI applications on commodity GPUs and edge devices."
-granite3-guardian,granite3-guardian:2b,2b,2.2,368.3K,,general,The IBM Granite Guardian 3.0 2B and 8B models are designed to detect risks in prompts and/or responses.
-granite3-guardian,granite3-guardian:8b,8b,5.8,368.3K,,general,The IBM Granite Guardian 3.0 2B and 8B models are designed to detect risks in prompts and/or responses.
-alfred,alfred:40b,40b,25.0,368.2K,,general,A robust conversational model designed to be used for both chat and instruct use cases.
-phi4-mini-reasoning,phi4-mini-reasoning:3.8b,3.8b,3.28,346.4K,,general|reasoning,Phi 4 mini reasoning is a lightweight open model that balances efficiency with advanced reasoning ability.
-olmo-3.1,olmo-3.1:32b,32b,20.2,335.2K,tools|thinking,general|reasoning,Olmo is a series of Open language models designed to enable the science of language models. These models are pre-trained on the Dolma 3 dataset and post-trained on the Dolci datasets.
-qwen3.8-flash-next,qwen3.8-flash-next,default,4.0,334.1K,vision|tools|thinking,general|reasoning|vision,This experimental preview of the architecture that will underpin Qwen4.
-deepseek-v4.1-flash,deepseek-v4.1-flash,default,4.0,333.2K,vision|tools|thinking|cloud,general|reasoning|vision,"Designed for greater capability, faster inference, higher throughput, and scaling to larger models."
-deepseek-v2.5,deepseek-v2.5:236b,236b,142.6,326.4K,,coding|general,An upgraded version of DeekSeek-V2 that integrates the general and coding abilities of both DeepSeek-V2-Chat and DeepSeek-Coder-V2-Instruct.
-bge-large,bge-large,default,4.0,321.3K,,general,Embedding model from BAAI mapping texts to vectors. embedding 335m
-smallthinker,smallthinker:3b,3b,2.8,291.2K,,general|reasoning,A new small reasoning model fine-tuned from the Qwen 2.5 3B Instruct model.
-kimi-k2.7-code,kimi-k2.7-code,default,4.0,277.3K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"Kimi K2.7 Code is Moonshot AI's coding-focused agentic model built upon Kimi K2.6, with substantial improvements on real-world long-horizon coding tasks and roughly 30% lower thinking-token usage."
-embeddinggemma-2,embeddinggemma-2,default,4.0,276.7K,,embedding,EmbeddingGemma 2 is a multimodal embedding model from Google built on the Gemma 4 architecture. vision embedding audio 270m 440m 570m 740m
-bonsai-2,bonsai-2:2b,2b,2.2,270.7K,vision|tools|thinking,general|reasoning|vision,Bonsai 2 from Prism ML is a family of vision models built for ternary weights – smaller models with close to full-precision quality.
-bonsai-2,bonsai-2:4b,4b,3.4,270.7K,vision|tools|thinking,general|reasoning|vision,Bonsai 2 from Prism ML is a family of vision models built for ternary weights – smaller models with close to full-precision quality.
-bonsai-2,bonsai-2:9b,9b,6.4,270.7K,vision|tools|thinking,general|reasoning|vision,Bonsai 2 from Prism ML is a family of vision models built for ternary weights – smaller models with close to full-precision quality.
-bonsai-2,bonsai-2:27b,27b,17.2,270.7K,vision|tools|thinking,general|reasoning|vision,Bonsai 2 from Prism ML is a family of vision models built for ternary weights – smaller models with close to full-precision quality.
-glm-5.3-flash,glm-5.3-flash,default,4.0,263.6K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"Z.ai's first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters."
-command-a,command-a:111b,111b,67.6,263.5K,tools,general,"111 billion parameter model optimized for demanding enterprises that require fast, secure, and high-quality AI"
-cogito-2.1,cogito-2.1:671b,671b,403.6,258.1K,,general,The Cogito v2.1 LLMs are instruction tuned generative models. All models are released under MIT license for commercial use.
-medgemma1.5,medgemma1.5:4b,4b,3.4,256.5K,vision,general|vision,MedGemma 1.5 4B is an updated version of the MedGemma 4B model.
-functiongemma,functiongemma,default,4.0,245K,,general,FunctionGemma is a specialized version of Google's Gemma 3 270M model fine-tuned explicitly for function calling. tools 270m
-marco-o1,marco-o1:7b,7b,5.2,241.8K,,general|reasoning,An open large reasoning model for real-world solutions by the Alibaba International Digital Commerce Group (AIDC-AI).
-command-r7b-arabic,command-r7b-arabic:7b,7b,5.2,224.4K,tools,general,A new state-of-the-art version of the lightweight Command R7B model that excels in advanced Arabic language capabilities for enterprises in the Middle East and Northern Africa.
-laguna-s-2.1,laguna-s-2.1,default,4.0,219.4K,tools|thinking,general|reasoning,"Our most capable model to date, designed for long-horizon work. 70.2% on Terminal-Bench 2.1 at 118B-A8B."
-ripple-preview,ripple-preview:65b,65b,40.0,218.3K,tools|thinking,coding|general|reasoning,"65B dense model built for agentic coding, with up to 1M tokens of context."
-tev1,tev1:0.8b,0.8b,1.48,217.3K,thinking,general|reasoning,A 4B decision model from Together AI for fast classification. tools decision
-tev1,tev1:4b,4b,3.4,217.3K,thinking,general|reasoning,A 4B decision model from Together AI for fast classification. tools decision
-mimo-v2.6,mimo-v2.6:9b,9b,6.4,217.2K,vision|tools|thinking,coding|general|reasoning|vision,MiMo-V2.6-Distill-Qwen-9B is Xiaomi MiMo’s 9B model for code and agent workflows
-nemotron-cascade-2,nemotron-cascade-2:30b,30b,19.0,200.3K,tools|thinking,general|reasoning,An open 30B MoE model from NVIDIA with 3B activated parameters that delivers strong reasoning and agentic capabilities.
-phonon,phonon,default,4.0,195.5K,,general,"Phonon is Gradium’s text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps."
-gpt-oss-safeguard,gpt-oss-safeguard:20b,20b,13.0,191.5K,tools|thinking,general|reasoning,gpt-oss-safeguard-20b and gpt-oss-safeguard-120b are safety reasoning models built-upon gpt-oss
-gpt-oss-safeguard,gpt-oss-safeguard:120b,120b,73.0,191.5K,tools|thinking,general|reasoning,gpt-oss-safeguard-20b and gpt-oss-safeguard-120b are safety reasoning models built-upon gpt-oss
-d3,d3:2b,2b,2.2,181.8K,,general,"Turn text, structured data, and images into scored choices, yes/no answers, and ratings. vision decision"
-d3,d3:4b,4b,3.4,181.8K,,general,"Turn text, structured data, and images into scored choices, yes/no answers, and ratings. vision decision"
-d3,d3:9b,9b,6.4,181.8K,,general,"Turn text, structured data, and images into scored choices, yes/no answers, and ratings. vision decision"
-d3,d3:27b,27b,17.2,181.8K,,general,"Turn text, structured data, and images into scored choices, yes/no answers, and ratings. vision decision"
-laguna-xs-2.1,laguna-xs-2.1,default,4.0,176.7K,tools|thinking,coding|general|reasoning,Laguna XS 2.1 is a 33B total parameter Mixture-of-Experts model with 3B activated parameters per token designed for agentic coding and long-horizon work on a local machine.
-nemotron-3-ultra,nemotron-3-ultra,default,4.0,167.3K,tools|thinking|cloud,general|reasoning,NVIDIA Nemotron 3 Ultra is built for high-throughput reasoning and long-running agent workflows.
-clef,clef:27b,27b,17.2,161.4K,cloud,general,Clef is a 27B multimodal model created by Cloudflare that turns a state and a schema of typed questions into decisions. vision decision
-lfm3,lfm3:1.7b,1.7b,2.02,154.9K,tools|thinking,general|reasoning,LFM3-1.7B is a tri-hybrid model for local agents and specialized applications.
-strands-decider,strands-decider:2b,2b,2.2,145.9K,,general,"A 2B decision model from Strands Agents for fast classification, routing, and scoring. decision"
-flint,flint:40b,40b,25.0,140.3K,tools|thinking,coding|general|reasoning,"Flint is a 39.8 billion-parameter mixture-of-experts model from Recursive, built for coding agents."
-kimi-k3,kimi-k3,default,4.0,134.6K,vision|tools|thinking|cloud,general|reasoning|vision,"Kimi K3 is an open-weight, native multimodal agentic model and our most capable model to date."
-nimble,nimble:9b,9b,6.4,133.4K,thinking,general|reasoning,"A 9B decision model from Bespoke Labs for fast, typed classification. tools decision"
-minicpm-v4.6,minicpm-v4.6:1b,1b,1.6,125.6K,vision,general|vision,A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Phone
-clef-flash,clef-flash:9b,9b,6.4,123.2K,,general,Clef-Flash is a 9B multimodal model that turns a state and a schema of typed questions into decisions. vision decision
-d1,d1:2b,2b,2.2,122.9K,,general,"d1 is a 3B decision model from Liquid AI, built on LFM2.5-VL-3B vision decision"
-d1,d1:3b,3b,2.8,122.9K,,general,"d1 is a 3B decision model from Liquid AI, built on LFM2.5-VL-3B vision decision"
-nemotron-3.5-bolt,nemotron-3.5-bolt,default,4.0,118K,,coding|general|reasoning,"Nemotron 3.5 Bolt is NVIDIA’s compact vision-language model for local coding, reasoning, and tool use. vision tools thinking audio e4b"
-lfm3-omni,lfm3-omni:2b,2b,2.2,109K,vision|tools|audio,audio|general|vision,"a single end-to-end model that understands text, images, video and audio, and answers in text and speech"
-north-mini-code-1.0,north-mini-code-1.0,default,4.0,108.9K,tools|thinking,coding|general|reasoning,"North Mini Code is Cohere's first model for developers — a 30B Mixture-of-Experts model with 3B active parameters, built for agentic software engineering."
-autotrust-jev,autotrust-jev:9b,9b,6.4,108.8K,,general,"AutoTrust’s decision models return choices, yes/no probabilities, and ratings for the questions you supply vision decision"
-autotrust-jev,autotrust-jev:35b,35b,22.0,108.8K,,general,"AutoTrust’s decision models return choices, yes/no probabilities, and ratings for the questions you supply vision decision"
-d1-omni,d1-omni:2b,2b,2.2,102.9K,,general,d1-omni is a multimodal 600M decision model from Liquid AI vision decision audio 600m
-minicpm-v4.5,minicpm-v4.5:8b,8b,5.8,95K,vision,general|vision,"A GPT-4o Level MLLM for Single Image, Multi Image and High-FPS Video Understanding on Your Phone"
-lfm3-vl,lfm3-vl:2b,2b,2.2,89.2K,vision|tools|thinking,general|reasoning|vision,LFM3-VL-2B is a vision-language model for on-device visual understanding.
-beam,beam,default,4.0,87.5K,tools|thinking|cloud,coding|general|reasoning,"Beam is an open model by Reflection designed to deliver strong performance for areas such as agentic tool use, coding and general reasoning with an emphasis on token efficient usage."
-pplx-decider-flash,pplx-decider-flash:4b,4b,3.4,76.4K,,general,"pplx-decider-flash is a 4B decision model from Perplexity, built on Qwen3.5-4B vision decision"
-lfm3-audio,lfm3-audio:2b,2b,2.2,75.5K,vision|tools|audio,audio|general|vision,"LFM3-Audio-2B is a compact, fully featured audio model."
-pplx-decider,pplx-decider:27b,27b,17.2,72.1K,,general,"pplx-decider is a 27B decision model from Perplexity, fine-tuned from Qwen3.8-27B vision decision"
-minimax-m3.1-flash,minimax-m3.1-flash,default,4.0,66K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while making online inference nearly three times faster and reducing usage costs by 70%."
-granite4.1-guardian,granite4.1-guardian:8b,8b,5.8,65.1K,tools|thinking,general|reasoning,Granite Guardian 4.1 is a specialized safety and judging model from IBM Research that evaluates whether LLM prompts and responses meet specified harm criteria.
-kev,kev,default,4.0,63.1K,,general,Kev scores answers to structured questions about a supplied text state in a single forward pass. decision
-nemotron-3.5-super,nemotron-3.5-super:120b,120b,73.0,62.9K,vision|tools|thinking,coding|general|reasoning|vision,"Nemotron 3.5 Super is NVIDIA’s vision-language model for coding, reasoning, tool use, and document understanding"
-laguna-xs.2,laguna-xs.2,default,4.0,62K,tools|thinking,coding|general|reasoning,Laguna XS.2 is a 33B total parameter Mixture-of-Experts model with 3B activated parameters per token designed for agentic coding and long-horizon work on a local machine.
-laya,laya,default,4.0,53.7K,,general,"Laya is a 421M decision model from Convai Innovations, fine-tuned from ModernBERT-large. embedding decision"
-nimble-v3,nimble-v3:9b,9b,6.4,49.8K,thinking,general|reasoning,"A 9B decision model from Bespoke Labs for fast classification, routing, and scoring. tools decision"
-mistral-large-4,mistral-large-4,default,4.0,45.9K,vision|tools|thinking|cloud,general|reasoning|vision,"Mistral Large 4 is Mistral's open-weight, general-purpose multimodal model. Its granular Mixture-of-Experts design activates 52B of 1.05T total parameters, with a 1.6B vision encoder handling images."
-kimi-k3.1-pro,kimi-k3.1-pro,default,4.0,44.2K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"Kimi K3.1 Pro is an open-weight, natively multimodal agentic model and our most capable 3T-class model to date, with a 1M-token context window and major gains in coding, 3D creation, financial research, and factual accuracy."
-muse-spark-open,muse-spark-open,default,4.0,32.1K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning."
-medgemma2,medgemma2:26b,26b,16.6,27.5K,,general,"Google's most advanced open model for health AI, built for real-world clinical workflows. vision tools thinking audio e4b"
-mimo-v2.6-flash,mimo-v2.6-flash,default,4.0,18.3K,vision|tools|thinking|cloud,general|reasoning|vision,"Xiaomi's efficiency-balanced MiMo-V2.6 checkpoint, with 309B total parameters, 15B active, omnimodal input, and a 1M token context."
-inkling-2-small,inkling-2-small,default,4.0,17.5K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"594B Mixture-of-Experts model (17B active) with image input and up to 1M tokens of context, built for agentic coding and knowledge work."
-mimo-v2.6-pro,mimo-v2.6-pro,default,4.0,17.2K,vision|tools|thinking|cloud,general|reasoning|vision,"Xiaomi's flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context."
-flint-1.1,flint-1.1,default,4.0,14.9K,tools|thinking,coding|general|reasoning,"Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window."
-molmo3,molmo3:4b,4b,3.4,12K,vision,general|reasoning|vision,"Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding."
-molmo3,molmo3:8b,8b,5.8,12K,vision,general|reasoning|vision,"Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding."
-hy4,hy4,default,4.0,11K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding."
-glm-5.4,glm-5.4,default,4.0,10.1K,vision|tools|thinking|cloud,general|reasoning|vision,GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.
-ergo,ergo,default,4.0,252,,general,"Amazon's frontier open-weights model for software engineering and agentic workflows. tools thinking cloud 5,"
+paraphrase-multilingual,paraphrase-multilingual,default,4.0,987.1K,,general,Sentence-transformers model that can be used for tasks like clustering or semantic search. embedding 278m
+nemotron-3.5-lightning,nemotron-3.5-lightning:30b,30b,19.0,981.9K,tools|thinking,general|reasoning,NVIDIA Nemotron 3.5 Lightning is an open 30B mixture-of-experts (MoE) model with 3B active parameters built for always-on agents.
+llama-pro,llama-pro,default,4.0,981.8K,,general,"An expansion of Llama 2 that specializes in integrating both general language understanding and domain-specific knowledge, particularly in programming and mathematics."
+yarn-mistral,yarn-mistral:7b,7b,5.2,965K,,general,An extension of Mistral to support context windows of 64K or 128K.
+nexusraven,nexusraven:13b,13b,8.8,958.8K,,general,Nexus Raven is a 13B instruction tuned model for function calling tasks.
+meditron,meditron:7b,7b,5.2,958.8K,,general,Open-source medical large language model adapted from Llama 2 to the medical domain.
+meditron,meditron:70b,70b,43.0,958.8K,,general,Open-source medical large language model adapted from Llama 2 to the medical domain.
+bakllava,bakllava:7b,7b,5.2,945.9K,vision,general|vision,BakLLaVA is a multimodal model consisting of the Mistral 7B base model augmented with the LLaVA architecture.
+command-r-plus,command-r-plus:104b,104b,63.4,865.8K,tools,general,"Command R+ is a powerful, scalable large language model purpose-built to excel at real-world enterprise use cases."
+ornith,ornith:9b,9b,6.4,850.8K,tools|thinking,coding|general|reasoning,A self-improving family of open-source models for agentic coding
+ornith,ornith:35b,35b,22.0,850.8K,tools|thinking,coding|general|reasoning,A self-improving family of open-source models for agentic coding
+qwen4,qwen4,default,4.0,825.6K,vision|tools|thinking,coding|general|reasoning|vision,"Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks."
+exaone-deep,exaone-deep:2.4b,2.4b,2.44,815.8K,,coding|general|reasoning,"EXAONE Deep exhibits superior capabilities in various reasoning tasks including math and coding benchmarks, ranging from 2.4B to 32B parameters developed and released by LG AI Research."
+exaone-deep,exaone-deep:7.8b,7.8b,5.68,815.8K,,coding|general|reasoning,"EXAONE Deep exhibits superior capabilities in various reasoning tasks including math and coding benchmarks, ranging from 2.4B to 32B parameters developed and released by LG AI Research."
+exaone-deep,exaone-deep:32b,32b,20.2,815.8K,,coding|general|reasoning,"EXAONE Deep exhibits superior capabilities in various reasoning tasks including math and coding benchmarks, ranging from 2.4B to 32B parameters developed and released by LG AI Research."
+nemotron3,nemotron3:33b,33b,20.8,794.3K,vision|tools|thinking|audio,audio|general|reasoning|vision,"NVIDIA Nemotron 3 Nano Omni is a multimodal large language model that unifies video, audio, image, and text understanding to support enterprise-grade Q&A, summarization, transcription, and document intelligence workflows."
+deepseek-v3.1,deepseek-v3.1:671b,671b,403.6,775.1K,tools|thinking,general|reasoning,DeepSeek-V3.1-Terminus is a hybrid model that supports both thinking mode and non-thinking mode.
+tinydolphin,tinydolphin:1.1b,1.1b,1.66,773.6K,,general,An experimental 1.1B parameter model trained on the new Dolphin 2.8 dataset by Eric Hartford and based on TinyLlama.
+medllama2,medllama2:7b,7b,5.2,767.2K,,general,Fine-tuned Llama 2 model to answer medical questions based on an open source medical dataset.
+nemotron-mini,nemotron-mini:4b,4b,3.4,762.9K,tools,general,"A commercial-friendly small language model by NVIDIA optimized for roleplay, RAG QA, and function calling."
+granite4.1,granite4.1:3b,3b,2.8,742.2K,tools,coding|general,"IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, and structured JSON output. Released under Apache 2.0 license."
+granite4.1,granite4.1:8b,8b,5.8,742.2K,tools,coding|general,"IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, and structured JSON output. Released under Apache 2.0 license."
+granite4.1,granite4.1:30b,30b,19.0,742.2K,tools,coding|general,"IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, and structured JSON output. Released under Apache 2.0 license."
+deepseek-ocr,deepseek-ocr:3b,3b,2.8,740.4K,vision,general|vision,DeepSeek-OCR is a vision-language model that can perform token-efficient OCR.
+codegeex4,codegeex4:9b,9b,6.4,734K,,coding|general,"A versatile model for AI software development scenarios, including code completion."
+opencoder,opencoder:1.5b,1.5b,1.9,722.2K,,coding|general,"OpenCoder is an open and reproducible code LLM family which includes 1.5B and 8B models, supporting chat in English and Chinese languages."
+opencoder,opencoder:8b,8b,5.8,722.2K,,coding|general,"OpenCoder is an open and reproducible code LLM family which includes 1.5B and 8B models, supporting chat in English and Chinese languages."
+wizardlm-uncensored,wizardlm-uncensored:13b,13b,8.8,689K,,general,Uncensored version of Wizard LM model
+nemotron,nemotron:70b,70b,43.0,668.1K,tools,general,Llama-3.1-Nemotron-70B-Instruct is a large language model customized by NVIDIA to improve the helpfulness of LLM generated responses to user queries.
+reflection,reflection:70b,70b,43.0,653.5K,,general|reasoning,A high-performing model trained with a new technique called Reflection-tuning that teaches a LLM to detect mistakes in its reasoning and correct course.
+exaone3.5,exaone3.5:2.4b,2.4b,2.44,648.5K,,general,"EXAONE 3.5 is a collection of instruction-tuned bilingual (English and Korean) generative models ranging from 2.4B to 32B parameters, developed and released by LG AI Research."
+exaone3.5,exaone3.5:7.8b,7.8b,5.68,648.5K,,general,"EXAONE 3.5 is a collection of instruction-tuned bilingual (English and Korean) generative models ranging from 2.4B to 32B parameters, developed and released by LG AI Research."
+exaone3.5,exaone3.5:32b,32b,20.2,648.5K,,general,"EXAONE 3.5 is a collection of instruction-tuned bilingual (English and Korean) generative models ranging from 2.4B to 32B parameters, developed and released by LG AI Research."
+codeup,codeup:13b,13b,8.8,636.8K,,coding|general,Great code generation model based on Llama2.
+qwen3-next,qwen3-next:80b,80b,49.0,635.2K,tools|thinking,general|reasoning,The first installment in the Qwen3-Next series with strong performance in terms of both parameter efficiency and inference speed.
+athene-v2,athene-v2:72b,72b,44.2,630.6K,tools,coding|general,"Athene-V2 is a 72B parameter model which excels at code completion, mathematics, and log extraction tasks."
+nous-hermes2-mixtral,nous-hermes2-mixtral:8x7b,8x7b,34.6,630K,,general,"The Nous Hermes 2 model from Nous Research, now trained over Mixtral."
+nuextract,nuextract:3.8b,3.8b,3.28,610.7K,,general,"A 3.8B model fine-tuned on a private high-quality synthetic dataset for information extraction, based on Phi-3."
+everythinglm,everythinglm:13b,13b,8.8,609.8K,,general,Uncensored Llama2 based model with support for a 16K context window.
+megadolphin,megadolphin:120b,120b,73.0,608.2K,,general,MegaDolphin-2.2-120b is a transformation of Dolphin-2.2-70b created by interleaving the model with itself.
+mathstral,mathstral:7b,7b,5.2,605.2K,,general|reasoning,MathΣtral: a 7B model designed for math reasoning and scientific discovery by Mistral AI.
+solar-pro,solar-pro:22b,22b,14.2,600.6K,,general,Solar Pro Preview: an advanced large language model (LLM) with 22 billion parameters designed to fit into a single GPU
+magicoder,magicoder:7b,7b,5.2,596.2K,,coding|general,"🎩 Magicoder is a family of 7B parameter models trained on 75K synthetic instruction data using OSS-Instruct, a novel approach to enlightening LLMs with open-source code snippets."
+stablelm-zephyr,stablelm-zephyr:3b,3b,2.8,583.6K,,general,"A lightweight chat model allowing accurate, and responsive output without requiring high-end hardware."
+notus,notus:7b,7b,5.2,583.4K,,general,A 7B chat model fine-tuned with high-quality data and based on Zephyr.
+falcon2,falcon2:11b,11b,7.6,579.5K,,general,Falcon2 is an 11B parameters causal decoder-only model built by TII and trained over 5T tokens.
+notux,notux:8x7b,8x7b,34.6,578.3K,,general,"A top-performing mixture of experts model, fine-tuned with high-quality data."
+ornith-1.5,ornith-1.5:9b,9b,6.4,577.1K,vision|tools|thinking,general|reasoning|vision,"Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement."
+ornith-1.5,ornith-1.5:35b,35b,22.0,577.1K,vision|tools|thinking,general|reasoning|vision,"Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement."
+ornith-1.5,ornith-1.5:122b,122b,74.2,577.1K,vision|tools|thinking,general|reasoning|vision,"Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement."
+ornith-1.5,ornith-1.5:397b,397b,239.2,577.1K,vision|tools|thinking,general|reasoning|vision,"Chirp Chirp! 🐦 We are introducing Ornith-1.5, a major step toward building foundation models through end-to-end self-improvement."
+bespoke-minicheck,bespoke-minicheck:7b,7b,5.2,573.2K,,general,A state-of-the-art fact-checking model developed by Bespoke Labs.
+duckdb-nsql,duckdb-nsql:7b,7b,5.2,567.7K,,coding|general,7B parameter text-to-SQL model made by MotherDuck and Numbers Station.
+firefunction-v2,firefunction-v2:70b,70b,43.0,562.9K,tools,general,"An open weights function calling model based on Llama 3, competitive with GPT-4o function calling capabilities."
+mistrallite,mistrallite:7b,7b,5.2,561.7K,,general,MistralLite is a fine-tuned model based on Mistral with enhanced capabilities of processing long contexts.
+minimax-m3,minimax-m3,default,4.0,557.5K,vision|tools|thinking|cloud,coding|general|reasoning|vision,MiniMax M3: Coding & Agentic Frontier. 1M context window. Native Multimodality.
+wizard-vicuna,wizard-vicuna:13b,13b,8.8,554.9K,,general,Wizard Vicuna is a 13B parameter model based on Llama 2 trained by MelodysDreamj.
+rnj-1,rnj-1:8b,8b,5.8,553.7K,tools,coding|general,"Rnj-1 is a family of 8B parameter open-weight, dense models trained from scratch by Essential AI, optimized for code and STEM with capabilities on par with SOTA open-weight models."
+deepseek-v4-pro,deepseek-v4-pro,default,4.0,551.5K,tools|thinking|cloud,general|reasoning,DeepSeek-V4-Pro is a frontier Mixture-of-Experts model with a large context window and three reasoning modes.
+open-orca-platypus2,open-orca-platypus2:13b,13b,8.8,547.3K,,coding|general,Merge of the Open Orca OpenChat model and the Garage-bAInd Platypus 2 model. Designed for chat and code generation.
+codebooga,codebooga:34b,34b,21.4,539.5K,,coding|general,A high-performing code instruct model created by merging two existing code models.
+kimi-k2.6,kimi-k2.6,default,4.0,538.4K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"Kimi K2.6 is an open-source, native multimodal agentic model that advances practical capabilities in long-horizon coding, coding-driven design, proactive autonomous execution, and swarm-based task orchestration."
+goliath,goliath,default,4.0,531.2K,,general,A language model created by combining two fine-tuned Llama 2 70B models into one.
+snowflake-arctic-embed2,snowflake-arctic-embed2,default,4.0,528.9K,,embedding,Snowflake's frontier embedding model. Arctic Embed 2.0 adds multilingual support without sacrificing English performance or scalability. embedding 568m
+medgemma,medgemma:4b,4b,3.4,520.7K,vision,general|vision,MedGemma is a collection of Gemma 3 variants that are trained for performance on medical text and image comprehension.
+medgemma,medgemma:27b,27b,17.2,520.7K,vision,general|vision,MedGemma is a collection of Gemma 3 variants that are trained for performance on medical text and image comprehension.
+muse-glimmer,muse-glimmer:30b,30b,19.0,512.8K,vision|tools|thinking,general|reasoning|vision,"Meta's latest open model built for always-on local agents. 30B parameters, licensed under Apache 2.0 and runs on a single GPU — tuned for tool use, long tasks, and failure recovery."
+olmo-3,olmo-3:7b,7b,5.2,509.3K,tools|thinking,general|reasoning,Olmo is a series of Open language models designed to enable the science of language models. These models are pre-trained on the Dolma 3 dataset and post-trained on the Dolci datasets.
+olmo-3,olmo-3:32b,32b,20.2,509.3K,tools|thinking,general|reasoning,Olmo is a series of Open language models designed to enable the science of language models. These models are pre-trained on the Dolma 3 dataset and post-trained on the Dolci datasets.
+granite3.2,granite3.2:2b,2b,2.2,501.9K,tools,general,Granite-3.2 is a family of long-context AI models from IBM Granite fine-tuned for thinking capabilities.
+granite3.2,granite3.2:8b,8b,5.8,501.9K,tools,general,Granite-3.2 is a family of long-context AI models from IBM Granite fine-tuned for thinking capabilities.
+glm-5.3,glm-5.3,default,4.0,468.1K,tools|thinking|cloud,coding|general|reasoning,"Z.ai's flagship model and the most capable open-weights model for coding, with major gains on long-horizon agentic tasks."
+granite-embedding,granite-embedding,default,4.0,466.2K,,embedding,"The IBM Granite Embedding 30M and 278M models models are text-only dense biencoder embedding models, with 30M available in English only and 278M serving multilingual use cases. embedding 30m 278m"
+sailor2,sailor2:1b,1b,1.6,456.8K,,general,"Sailor2 are multilingual language models made for South-East Asia. Available in 1B, 8B, and 20B parameter sizes."
+sailor2,sailor2:8b,8b,5.8,456.8K,,general,"Sailor2 are multilingual language models made for South-East Asia. Available in 1B, 8B, and 20B parameter sizes."
+sailor2,sailor2:20b,20b,13.0,456.8K,,general,"Sailor2 are multilingual language models made for South-East Asia. Available in 1B, 8B, and 20B parameter sizes."
+mistral-medium-3.5,mistral-medium-3.5:128b,128b,77.8,455.8K,vision|tools|thinking,coding|general|reasoning|vision,"Mistral Medium 3.5 is the first flagship model of Mistral AI that merged instruction-following, reasoning, and coding in a single set of 128B weights."
+r1-1776,r1-1776:70b,70b,43.0,449.1K,,general|reasoning,"A version of the DeepSeek-R1 model that has been post trained to provide unbiased, accurate, and factual information by Perplexity."
+r1-1776,r1-1776:671b,671b,403.6,449.1K,,general|reasoning,"A version of the DeepSeek-R1 model that has been post trained to provide unbiased, accurate, and factual information by Perplexity."
+tulu3,tulu3:8b,8b,5.8,444.8K,,coding|general,"Tülu 3 is a leading instruction following model family, offering fully open-source data, code, and recipes by the The Allen Institute for AI."
+tulu3,tulu3:70b,70b,43.0,444.8K,,coding|general,"Tülu 3 is a leading instruction following model family, offering fully open-source data, code, and recipes by the The Allen Institute for AI."
+lfm2.5,lfm2.5:8b,8b,5.8,440.8K,tools|thinking,general|reasoning,"LFM2.5-8B-A1B, an edge model built for fast, reliable tool calling on consumer hardware."
+lfm2.5,lfm2.5:24b,24b,15.4,440.8K,tools|thinking,general|reasoning,"LFM2.5-8B-A1B, an edge model built for fast, reliable tool calling on consumer hardware."
+dbrx,dbrx:132b,132b,80.2,401K,,general,"DBRX is an open, general-purpose LLM created by Databricks."
+devstral-2,devstral-2:123b,123b,74.8,400.5K,tools,coding|general,"123B model that excels at using tools to explore codebases, editing multiple files and power software engineering agents."
+glm-5.2,glm-5.2,default,4.0,397.7K,tools|thinking|cloud,general|reasoning,GLM-5.2 is Z.ai’s flagship model for the era of long-horizon tasks.
+inkling-2-mini,inkling-2-mini,default,4.0,394.4K,vision|tools|thinking,general|reasoning|vision,"Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token."
+granite4.2,granite4.2:3b,3b,2.8,387.4K,,coding|general,"IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, thinking and structured JSON output. Released under Apache 2.0 license."
+granite4.2,granite4.2:8b,8b,5.8,387.4K,,coding|general,"IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, thinking and structured JSON output. Released under Apache 2.0 license."
+granite4.2,granite4.2:30b,30b,19.0,387.4K,,coding|general,"IBM Granite Models are a family of enterprise-ready, open foundation models that support multilingual capabilities, coding, retrieval-augmented generation (RAG), tool use, thinking and structured JSON output. Released under Apache 2.0 license."
+command-r7b,command-r7b:7b,7b,5.2,372.6K,tools,general,"The smallest model in Cohere's R series delivers top-tier speed, efficiency, and quality to build powerful AI applications on commodity GPUs and edge devices."
+alfred,alfred:40b,40b,25.0,369.1K,,general,A robust conversational model designed to be used for both chat and instruct use cases.
+granite3-guardian,granite3-guardian:2b,2b,2.2,368.8K,,general,The IBM Granite Guardian 3.0 2B and 8B models are designed to detect risks in prompts and/or responses.
+granite3-guardian,granite3-guardian:8b,8b,5.8,368.8K,,general,The IBM Granite Guardian 3.0 2B and 8B models are designed to detect risks in prompts and/or responses.
+phi4-mini-reasoning,phi4-mini-reasoning:3.8b,3.8b,3.28,347.2K,,general|reasoning,Phi 4 mini reasoning is a lightweight open model that balances efficiency with advanced reasoning ability.
+qwen3.8-flash-next,qwen3.8-flash-next,default,4.0,336.5K,vision|tools|thinking,general|reasoning|vision,This experimental preview of the architecture that will underpin Qwen4.
+olmo-3.1,olmo-3.1:32b,32b,20.2,335.9K,tools|thinking,general|reasoning,Olmo is a series of Open language models designed to enable the science of language models. These models are pre-trained on the Dolma 3 dataset and post-trained on the Dolci datasets.
+deepseek-v4.1-flash,deepseek-v4.1-flash,default,4.0,335.8K,vision|tools|thinking|cloud,general|reasoning|vision,"Designed for greater capability, faster inference, higher throughput, and scaling to larger models."
+deepseek-v2.5,deepseek-v2.5:236b,236b,142.6,327.1K,,coding|general,An upgraded version of DeekSeek-V2 that integrates the general and coding abilities of both DeepSeek-V2-Chat and DeepSeek-Coder-V2-Instruct.
+bge-large,bge-large,default,4.0,322K,,general,Embedding model from BAAI mapping texts to vectors. embedding 335m
+smallthinker,smallthinker:3b,3b,2.8,291.8K,,general|reasoning,A new small reasoning model fine-tuned from the Qwen 2.5 3B Instruct model.
+embeddinggemma-2,embeddinggemma-2,default,4.0,286.2K,,embedding,EmbeddingGemma 2 is a multimodal embedding model from Google built on the Gemma 4 architecture. vision embedding audio 270m 440m 570m 740m
+kimi-k2.7-code,kimi-k2.7-code,default,4.0,277.9K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"Kimi K2.7 Code is Moonshot AI's coding-focused agentic model built upon Kimi K2.6, with substantial improvements on real-world long-horizon coding tasks and roughly 30% lower thinking-token usage."
+bonsai-2,bonsai-2:2b,2b,2.2,274.6K,vision|tools|thinking,general|reasoning|vision,Bonsai 2 from Prism ML is a family of vision models built for ternary weights – smaller models with close to full-precision quality.
+bonsai-2,bonsai-2:4b,4b,3.4,274.6K,vision|tools|thinking,general|reasoning|vision,Bonsai 2 from Prism ML is a family of vision models built for ternary weights – smaller models with close to full-precision quality.
+bonsai-2,bonsai-2:9b,9b,6.4,274.6K,vision|tools|thinking,general|reasoning|vision,Bonsai 2 from Prism ML is a family of vision models built for ternary weights – smaller models with close to full-precision quality.
+bonsai-2,bonsai-2:27b,27b,17.2,274.6K,vision|tools|thinking,general|reasoning|vision,Bonsai 2 from Prism ML is a family of vision models built for ternary weights – smaller models with close to full-precision quality.
+glm-5.3-flash,glm-5.3-flash,default,4.0,265.5K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"Z.ai's first natively multimodal model, approaching Claude Opus 4.8 on coding and agentic benchmarks with just 18B active parameters."
+command-a,command-a:111b,111b,67.6,264.1K,tools,general,"111 billion parameter model optimized for demanding enterprises that require fast, secure, and high-quality AI"
+cogito-2.1,cogito-2.1:671b,671b,403.6,258.9K,,general,The Cogito v2.1 LLMs are instruction tuned generative models. All models are released under MIT license for commercial use.
+medgemma1.5,medgemma1.5:4b,4b,3.4,257.3K,vision,general|vision,MedGemma 1.5 4B is an updated version of the MedGemma 4B model.
+functiongemma,functiongemma,default,4.0,245.9K,,general,FunctionGemma is a specialized version of Google's Gemma 3 270M model fine-tuned explicitly for function calling. tools 270m
+marco-o1,marco-o1:7b,7b,5.2,242.4K,,general|reasoning,An open large reasoning model for real-world solutions by the Alibaba International Digital Commerce Group (AIDC-AI).
+command-r7b-arabic,command-r7b-arabic:7b,7b,5.2,224.7K,tools,general,A new state-of-the-art version of the lightweight Command R7B model that excels in advanced Arabic language capabilities for enterprises in the Middle East and Northern Africa.
+tev1,tev1:0.8b,0.8b,1.48,220.8K,thinking,general|reasoning,A 4B decision model from Together AI for fast classification. tools decision
+tev1,tev1:4b,4b,3.4,220.8K,thinking,general|reasoning,A 4B decision model from Together AI for fast classification. tools decision
+laguna-s-2.1,laguna-s-2.1,default,4.0,220.5K,tools|thinking,general|reasoning,"Our most capable model to date, designed for long-horizon work. 70.2% on Terminal-Bench 2.1 at 118B-A8B."
+mimo-v2.6,mimo-v2.6:9b,9b,6.4,220.2K,vision|tools|thinking,coding|general|reasoning|vision,MiMo-V2.6-Distill-Qwen-9B is Xiaomi MiMo’s 9B model for code and agent workflows
+ripple-preview,ripple-preview:65b,65b,40.0,219.8K,tools|thinking,coding|general|reasoning,"65B dense model built for agentic coding, with up to 1M tokens of context."
+nemotron-cascade-2,nemotron-cascade-2:30b,30b,19.0,201.7K,tools|thinking,general|reasoning,An open 30B MoE model from NVIDIA with 3B activated parameters that delivers strong reasoning and agentic capabilities.
+phonon,phonon,default,4.0,197.7K,,general,"Phonon is Gradium’s text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps."
+gpt-oss-safeguard,gpt-oss-safeguard:20b,20b,13.0,192.1K,tools|thinking,general|reasoning,gpt-oss-safeguard-20b and gpt-oss-safeguard-120b are safety reasoning models built-upon gpt-oss
+gpt-oss-safeguard,gpt-oss-safeguard:120b,120b,73.0,192.1K,tools|thinking,general|reasoning,gpt-oss-safeguard-20b and gpt-oss-safeguard-120b are safety reasoning models built-upon gpt-oss
+d3,d3:2b,2b,2.2,187.3K,,general,"Turn text, structured data, and images into scored choices, yes/no answers, and ratings. vision decision"
+d3,d3:4b,4b,3.4,187.3K,,general,"Turn text, structured data, and images into scored choices, yes/no answers, and ratings. vision decision"
+d3,d3:9b,9b,6.4,187.3K,,general,"Turn text, structured data, and images into scored choices, yes/no answers, and ratings. vision decision"
+d3,d3:27b,27b,17.2,187.3K,,general,"Turn text, structured data, and images into scored choices, yes/no answers, and ratings. vision decision"
+laguna-xs-2.1,laguna-xs-2.1,default,4.0,186.7K,tools|thinking,coding|general|reasoning,Laguna XS 2.1 is a 33B total parameter Mixture-of-Experts model with 3B activated parameters per token designed for agentic coding and long-horizon work on a local machine.
+nemotron-3-ultra,nemotron-3-ultra,default,4.0,168K,tools|thinking|cloud,general|reasoning,NVIDIA Nemotron 3 Ultra is built for high-throughput reasoning and long-running agent workflows.
+clef,clef:27b,27b,17.2,163.8K,cloud,general,Clef is a 27B multimodal model created by Cloudflare that turns a state and a schema of typed questions into decisions. vision decision
+lfm3,lfm3:1.7b,1.7b,2.02,157.4K,tools|thinking,general|reasoning,LFM3-1.7B is a tri-hybrid model for local agents and specialized applications.
+strands-decider,strands-decider:2b,2b,2.2,146.5K,,general,"A 2B decision model from Strands Agents for fast classification, routing, and scoring. decision"
+flint,flint:40b,40b,25.0,141.7K,tools|thinking,coding|general|reasoning,"Flint is a 39.8 billion-parameter mixture-of-experts model from Recursive, built for coding agents."
+nimble,nimble:9b,9b,6.4,136.1K,thinking,general|reasoning,"A 9B decision model from Bespoke Labs for fast, typed classification. tools decision"
+kimi-k3,kimi-k3,default,4.0,135.2K,vision|tools|thinking|cloud,general|reasoning|vision,"Kimi K3 is an open-weight, native multimodal agentic model and our most capable model to date."
+d1,d1:2b,2b,2.2,127.7K,,general,"d1 is a 3B decision model from Liquid AI, built on LFM2.5-VL-3B vision decision"
+d1,d1:3b,3b,2.8,127.7K,,general,"d1 is a 3B decision model from Liquid AI, built on LFM2.5-VL-3B vision decision"
+minicpm-v4.6,minicpm-v4.6:1b,1b,1.6,127.2K,vision,general|vision,A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Phone
+clef-flash,clef-flash:9b,9b,6.4,126.1K,,general,Clef-Flash is a 9B multimodal model that turns a state and a schema of typed questions into decisions. vision decision
+nemotron-3.5-bolt,nemotron-3.5-bolt,default,4.0,120.1K,,coding|general|reasoning,"Nemotron 3.5 Bolt is NVIDIA’s compact vision-language model for local coding, reasoning, and tool use. vision tools thinking audio e4b"
+autotrust-jev,autotrust-jev:9b,9b,6.4,110.7K,,general,"AutoTrust’s decision models return choices, yes/no probabilities, and ratings for the questions you supply vision decision"
+autotrust-jev,autotrust-jev:35b,35b,22.0,110.7K,,general,"AutoTrust’s decision models return choices, yes/no probabilities, and ratings for the questions you supply vision decision"
+lfm3-omni,lfm3-omni:2b,2b,2.2,110.4K,vision|tools|audio,audio|general|vision,"a single end-to-end model that understands text, images, video and audio, and answers in text and speech"
+north-mini-code-1.0,north-mini-code-1.0,default,4.0,109.7K,tools|thinking,coding|general|reasoning,"North Mini Code is Cohere's first model for developers — a 30B Mixture-of-Experts model with 3B active parameters, built for agentic software engineering."
+d1-omni,d1-omni:2b,2b,2.2,106K,,general,d1-omni is a multimodal 600M decision model from Liquid AI vision decision audio 600m
+minicpm-v4.5,minicpm-v4.5:8b,8b,5.8,96K,vision,general|vision,"A GPT-4o Level MLLM for Single Image, Multi Image and High-FPS Video Understanding on Your Phone"
+lfm3-vl,lfm3-vl:2b,2b,2.2,90.6K,vision|tools|thinking,general|reasoning|vision,LFM3-VL-2B is a vision-language model for on-device visual understanding.
+beam,beam,default,4.0,88.1K,tools|thinking|cloud,coding|general|reasoning,"Beam is an open model by Reflection designed to deliver strong performance for areas such as agentic tool use, coding and general reasoning with an emphasis on token efficient usage."
+pplx-decider-flash,pplx-decider-flash:4b,4b,3.4,77.7K,,general,"pplx-decider-flash is a 4B decision model from Perplexity, built on Qwen3.5-4B vision decision"
+lfm3-audio,lfm3-audio:2b,2b,2.2,76.8K,vision|tools|audio,audio|general|vision,"LFM3-Audio-2B is a compact, fully featured audio model."
+pplx-decider,pplx-decider:27b,27b,17.2,74.4K,,general,"pplx-decider is a 27B decision model from Perplexity, fine-tuned from Qwen3.8-27B vision decision"
+minimax-m3.1-flash,minimax-m3.1-flash,default,4.0,66.6K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while making online inference nearly three times faster and reducing usage costs by 70%."
+granite4.1-guardian,granite4.1-guardian:8b,8b,5.8,66K,tools|thinking,general|reasoning,Granite Guardian 4.1 is a specialized safety and judging model from IBM Research that evaluates whether LLM prompts and responses meet specified harm criteria.
+kev,kev,default,4.0,64.4K,,general,Kev scores answers to structured questions about a supplied text state in a single forward pass. decision
+nemotron-3.5-super,nemotron-3.5-super:120b,120b,73.0,64.3K,vision|tools|thinking,coding|general|reasoning|vision,"Nemotron 3.5 Super is NVIDIA’s vision-language model for coding, reasoning, tool use, and document understanding"
+laguna-xs.2,laguna-xs.2,default,4.0,62.6K,tools|thinking,coding|general|reasoning,Laguna XS.2 is a 33B total parameter Mixture-of-Experts model with 3B activated parameters per token designed for agentic coding and long-horizon work on a local machine.
+laya,laya,default,4.0,56.3K,,general,"Laya is a 421M decision model from Convai Innovations, fine-tuned from ModernBERT-large. embedding decision"
+nimble-v3,nimble-v3:9b,9b,6.4,50.7K,thinking,general|reasoning,"A 9B decision model from Bespoke Labs for fast classification, routing, and scoring. tools decision"
+mistral-large-4,mistral-large-4,default,4.0,46.6K,vision|tools|thinking|cloud,general|reasoning|vision,"Mistral Large 4 is Mistral's open-weight, general-purpose multimodal model. Its granular Mixture-of-Experts design activates 52B of 1.05T total parameters, with a 1.6B vision encoder handling images."
+kimi-k3.1-pro,kimi-k3.1-pro,default,4.0,45.2K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"Kimi K3.1 Pro is an open-weight, natively multimodal agentic model and our most capable 3T-class model to date, with a 1M-token context window and major gains in coding, 3D creation, financial research, and factual accuracy."
+muse-spark-open,muse-spark-open,default,4.0,32.6K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning."
+medgemma2,medgemma2:26b,26b,16.6,31.9K,,general,"Google's most advanced open model for health AI, built for real-world clinical workflows. vision tools thinking audio e4b"
+mimo-v2.6-flash,mimo-v2.6-flash,default,4.0,18.9K,vision|tools|thinking|cloud,general|reasoning|vision,"Xiaomi's efficiency-balanced MiMo-V2.6 checkpoint, with 309B total parameters, 15B active, omnimodal input, and a 1M token context."
+inkling-2-small,inkling-2-small,default,4.0,18.1K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"594B Mixture-of-Experts model (17B active) with image input and up to 1M tokens of context, built for agentic coding and knowledge work."
+mimo-v2.6-pro,mimo-v2.6-pro,default,4.0,17.7K,vision|tools|thinking|cloud,general|reasoning|vision,"Xiaomi's flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context."
+flint-1.1,flint-1.1,default,4.0,17K,tools|thinking,coding|general|reasoning,"Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window."
+molmo3,molmo3:4b,4b,3.4,16.5K,vision,general|reasoning|vision,"Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding."
+molmo3,molmo3:8b,8b,5.8,16.5K,vision,general|reasoning|vision,"Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding."
+hy4,hy4,default,4.0,11.7K,vision|tools|thinking|cloud,coding|general|reasoning|vision,"Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding."
+glm-5.4,glm-5.4,default,4.0,11.4K,vision|tools|thinking|cloud,general|reasoning|vision,GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.
+ergo,ergo,default,4.0,072,,general,"Amazon's frontier open-weights model for software engineering and agentic workflows. tools thinking cloud 6,"
