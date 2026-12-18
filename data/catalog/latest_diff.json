@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "live",
-  "model_count": 281,
-  "variant_count": 473,
+  "model_count": 283,
+  "variant_count": 475,
   "diff": {
     "added": [
-      "clef-2",
-      "d3.1-nano",
-      "nemotron-3.5-decision"
+      "embeddinggemma-biomed",
+      "molmoweb2"
     ],
     "removed": []
   }
