@@ -1,12 +1,11 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "source": "live",
-  "model_count": 283,
-  "variant_count": 475,
+  "model_count": 284,
+  "variant_count": 476,
   "diff": {
     "added": [
-      "embeddinggemma-biomed",
-      "molmoweb2"
+      "muse-glimmer-1.5"
     ],
     "removed": []
   }
