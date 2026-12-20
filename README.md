@@ -185,8 +185,8 @@ twine upload dist/*
 
 | Metric | Count |
 |--------|------:|
-| **Today** (2026-12-20) | 11 |
-| **Total (cumulative)** | 1,935 |
+| **Today** (2026-12-21) | 6 |
+| **Total (cumulative)** | 1,941 |
 
 > Updated daily via GitHub Actions
 ## License
