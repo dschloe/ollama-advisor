@@ -1,11 +1,12 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "source": "live",
-  "model_count": 284,
-  "variant_count": 476,
+  "model_count": 286,
+  "variant_count": 481,
   "diff": {
     "added": [
-      "muse-glimmer-1.5"
+      "mistral-5-flash",
+      "mistral-5-nano"
     ],
     "removed": []
   }
