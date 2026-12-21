@@ -1,13 +1,10 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "source": "live",
   "model_count": 286,
   "variant_count": 481,
   "diff": {
-    "added": [
-      "mistral-5-flash",
-      "mistral-5-nano"
-    ],
+    "added": [],
     "removed": []
   }
 }
