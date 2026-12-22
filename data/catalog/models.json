@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-21T13:41:57.102337+00:00",
-  "date": "2026-12-21",
+  "fetched_at": "2026-12-22T13:04:53.526772+00:00",
+  "date": "2026-12-22",
   "source": "live",
   "updated": true,
   "model_count": 286,
@@ -50,7 +50,7 @@
         "embedding"
       ],
       "param_sizes": [],
-      "pulls": "101.4M",
+      "pulls": "101.5M",
       "variants": [
         {
           "tag": "nomic-embed-text",
@@ -78,7 +78,7 @@
         "70b",
         "671b"
       ],
-      "pulls": "96.1M",
+      "pulls": "96.2M",
       "variants": [
         {
           "tag": "deepseek-r1:1.5b",
@@ -131,7 +131,7 @@
         "1b",
         "3b"
       ],
-      "pulls": "90.1M",
+      "pulls": "90.2M",
       "variants": [
         {
           "tag": "llama3.2:1b",
@@ -163,7 +163,7 @@
         "32b",
         "72b"
       ],
-      "pulls": "52.1M",
+      "pulls": "52.4M",
       "variants": [
         {
           "tag": "qwen2.5:0.5b",
@@ -222,7 +222,7 @@
         "32b",
         "235b"
       ],
-      "pulls": "48.5M",
+      "pulls": "48.7M",
       "variants": [
         {
           "tag": "qwen3:0.6b",
@@ -368,7 +368,7 @@
         "26b",
         "31b"
       ],
-      "pulls": "31.8M",
+      "pulls": "31.9M",
       "variants": [
         {
           "tag": "gemma4:12b",
@@ -409,7 +409,7 @@
         "35b",
         "122b"
       ],
-      "pulls": "30.7M",
+      "pulls": "30.9M",
       "variants": [
         {
           "tag": "qwen3.5:0.8b",
@@ -585,7 +585,7 @@
         "20b",
         "120b"
       ],
-      "pulls": "16.7M",
+      "pulls": "16.8M",
       "variants": [
         {
           "tag": "gpt-oss:20b",
@@ -670,7 +670,7 @@
       "description": "BGE-M3 is a new model from BAAI distinguished for its versatility in Multi-Functionality, Multi-Linguality, and Multi-Granularity. embedding 567m",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "9.8M",
+      "pulls": "9.9M",
       "variants": [
         {
           "tag": "bge-m3",
@@ -714,7 +714,7 @@
       "param_sizes": [
         "27b"
       ],
-      "pulls": "9.3M",
+      "pulls": "9.4M",
       "variants": [
         {
           "tag": "qwen3.8:27b",
@@ -739,7 +739,7 @@
         "34b",
         "70b"
       ],
-      "pulls": "8.9M",
+      "pulls": "9M",
       "variants": [
         {
           "tag": "codellama:7b",
@@ -1037,7 +1037,7 @@
       "param_sizes": [
         "1.1b"
       ],
-      "pulls": "7.1M",
+      "pulls": "7.2M",
       "variants": [
         {
           "tag": "tinyllama:1.1b",
@@ -1171,7 +1171,7 @@
         "4b",
         "8b"
       ],
-      "pulls": "5.3M",
+      "pulls": "5.4M",
       "variants": [
         {
           "tag": "qwen3-embedding:0.6b",
@@ -2068,6 +2068,28 @@
       ]
     },
     {
+      "identifier": "phi4-mini",
+      "description": "Phi-4-mini brings significant enhancements in multilingual support, reasoning, and mathematics, and now, the long-awaited function calling feature is finally supported.",
+      "capabilities": [
+        "tools"
+      ],
+      "param_sizes": [
+        "3.8b"
+      ],
+      "pulls": "2.1M",
+      "variants": [
+        {
+          "tag": "phi4-mini:3.8b",
+          "param_size": "3.8b",
+          "required_gb": 3.28
+        }
+      ],
+      "purposes": [
+        "general",
+        "reasoning"
+      ]
+    },
+    {
       "identifier": "dolphin-mixtral",
       "description": "Uncensored, 8x7b and 8x22b fine-tuned models based on the Mixtral mixture of experts models that excels at coding tasks. Created by Eric Hartford.",
       "capabilities": [],
@@ -2091,28 +2113,6 @@
       "purposes": [
         "coding",
         "general"
-      ]
-    },
-    {
-      "identifier": "phi4-mini",
-      "description": "Phi-4-mini brings significant enhancements in multilingual support, reasoning, and mathematics, and now, the long-awaited function calling feature is finally supported.",
-      "capabilities": [
-        "tools"
-      ],
-      "param_sizes": [
-        "3.8b"
-      ],
-      "pulls": "2.1M",
-      "variants": [
-        {
-          "tag": "phi4-mini:3.8b",
-          "param_size": "3.8b",
-          "required_gb": 3.28
-        }
-      ],
-      "purposes": [
-        "general",
-        "reasoning"
       ]
     },
     {
@@ -2165,6 +2165,30 @@
       ]
     },
     {
+      "identifier": "qwen4",
+      "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
+      "capabilities": [
+        "vision",
+        "tools",
+        "thinking"
+      ],
+      "param_sizes": [],
+      "pulls": "2M",
+      "variants": [
+        {
+          "tag": "qwen4",
+          "param_size": "default",
+          "required_gb": 4.0
+        }
+      ],
+      "purposes": [
+        "coding",
+        "general",
+        "reasoning",
+        "vision"
+      ]
+    },
+    {
       "identifier": "hermes3",
       "description": "Hermes 3 is the latest version of the flagship Hermes series of LLMs by Nous Research",
       "capabilities": [
@@ -2201,30 +2225,6 @@
       ],
       "purposes": [
         "general"
-      ]
-    },
-    {
-      "identifier": "qwen4",
-      "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
-      "capabilities": [
-        "vision",
-        "tools",
-        "thinking"
-      ],
-      "param_sizes": [],
-      "pulls": "1.9M",
-      "variants": [
-        {
-          "tag": "qwen4",
-          "param_size": "default",
-          "required_gb": 4.0
-        }
-      ],
-      "purposes": [
-        "coding",
-        "general",
-        "reasoning",
-        "vision"
       ]
     },
     {
@@ -2915,7 +2915,7 @@
         "7b",
         "72b"
       ],
-      "pulls": "1.2M",
+      "pulls": "1.3M",
       "variants": [
         {
           "tag": "qwen2-math:1.5b",
@@ -3011,32 +3011,6 @@
       ]
     },
     {
-      "identifier": "openthinker",
-      "description": "A fully open-source family of reasoning models built using a dataset derived by distilling DeepSeek-R1.",
-      "capabilities": [],
-      "param_sizes": [
-        "7b",
-        "32b"
-      ],
-      "pulls": "1.2M",
-      "variants": [
-        {
-          "tag": "openthinker:7b",
-          "param_size": "7b",
-          "required_gb": 5.2
-        },
-        {
-          "tag": "openthinker:32b",
-          "param_size": "32b",
-          "required_gb": 20.2
-        }
-      ],
-      "purposes": [
-        "general",
-        "reasoning"
-      ]
-    },
-    {
       "identifier": "granite3.3",
       "description": "IBM Granite 2B and 8B models are 128K context length language models that have been fine-tuned for improved reasoning and instruction-following capabilities.",
       "capabilities": [
@@ -3057,6 +3031,32 @@
           "tag": "granite3.3:8b",
           "param_size": "8b",
           "required_gb": 5.8
+        }
+      ],
+      "purposes": [
+        "general",
+        "reasoning"
+      ]
+    },
+    {
+      "identifier": "openthinker",
+      "description": "A fully open-source family of reasoning models built using a dataset derived by distilling DeepSeek-R1.",
+      "capabilities": [],
+      "param_sizes": [
+        "7b",
+        "32b"
+      ],
+      "pulls": "1.2M",
+      "variants": [
+        {
+          "tag": "openthinker:7b",
+          "param_size": "7b",
+          "required_gb": 5.2
+        },
+        {
+          "tag": "openthinker:32b",
+          "param_size": "32b",
+          "required_gb": 20.2
         }
       ],
       "purposes": [
@@ -3633,25 +3633,6 @@
       ]
     },
     {
-      "identifier": "starling-lm",
-      "description": "Starling is a large language model trained by reinforcement learning from AI feedback focused on improving chatbot helpfulness.",
-      "capabilities": [],
-      "param_sizes": [
-        "7b"
-      ],
-      "pulls": "1.1M",
-      "variants": [
-        {
-          "tag": "starling-lm:7b",
-          "param_size": "7b",
-          "required_gb": 5.2
-        }
-      ],
-      "purposes": [
-        "general"
-      ]
-    },
-    {
       "identifier": "solar",
       "description": "A compact, yet powerful 10.7B large language model designed for single-turn conversation.",
       "capabilities": [],
@@ -3664,6 +3645,25 @@
           "tag": "solar:10.7b",
           "param_size": "10.7b",
           "required_gb": 7.42
+        }
+      ],
+      "purposes": [
+        "general"
+      ]
+    },
+    {
+      "identifier": "starling-lm",
+      "description": "Starling is a large language model trained by reinforcement learning from AI feedback focused on improving chatbot helpfulness.",
+      "capabilities": [],
+      "param_sizes": [
+        "7b"
+      ],
+      "pulls": "1.1M",
+      "variants": [
+        {
+          "tag": "starling-lm:7b",
+          "param_size": "7b",
+          "required_gb": 5.2
         }
       ],
       "purposes": [
@@ -3882,7 +3882,7 @@
       "description": "Sentence-transformers model that can be used for tasks like clustering or semantic search. embedding 278m",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "994.9K",
+      "pulls": "995.5K",
       "variants": [
         {
           "tag": "paraphrase-multilingual",
@@ -3902,7 +3902,7 @@
         "7b",
         "70b"
       ],
-      "pulls": "992.5K",
+      "pulls": "995.4K",
       "variants": [
         {
           "tag": "meditron:7b",
@@ -3924,7 +3924,7 @@
       "description": "An expansion of Llama 2 that specializes in integrating both general language understanding and domain-specific knowledge, particularly in programming and mathematics.",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "990.9K",
+      "pulls": "991.7K",
       "variants": [
         {
           "tag": "llama-pro",
@@ -3943,7 +3943,7 @@
       "param_sizes": [
         "7b"
       ],
-      "pulls": "972.9K",
+      "pulls": "973.5K",
       "variants": [
         {
           "tag": "yarn-mistral:7b",
@@ -3962,7 +3962,7 @@
       "param_sizes": [
         "13b"
       ],
-      "pulls": "966.8K",
+      "pulls": "967.5K",
       "variants": [
         {
           "tag": "nexusraven:13b",
@@ -3983,7 +3983,7 @@
       "param_sizes": [
         "7b"
       ],
-      "pulls": "963.2K",
+      "pulls": "966.1K",
       "variants": [
         {
           "tag": "bakllava:7b",
@@ -4007,7 +4007,7 @@
         "9b",
         "35b"
       ],
-      "pulls": "884.4K",
+      "pulls": "887.4K",
       "variants": [
         {
           "tag": "ornith:9b",
@@ -4035,7 +4035,7 @@
       "param_sizes": [
         "104b"
       ],
-      "pulls": "875.2K",
+      "pulls": "876K",
       "variants": [
         {
           "tag": "command-r-plus:104b",
@@ -4056,7 +4056,7 @@
         "7.8b",
         "32b"
       ],
-      "pulls": "822K",
+      "pulls": "822.5K",
       "variants": [
         {
           "tag": "exaone-deep:2.4b",
@@ -4092,7 +4092,7 @@
       "param_sizes": [
         "33b"
       ],
-      "pulls": "812.5K",
+      "pulls": "813.9K",
       "variants": [
         {
           "tag": "nemotron3:33b",
@@ -4118,7 +4118,7 @@
         "8b",
         "30b"
       ],
-      "pulls": "790.6K",
+      "pulls": "794.2K",
       "variants": [
         {
           "tag": "granite4.1:3b",
@@ -4148,7 +4148,7 @@
       "param_sizes": [
         "7b"
       ],
-      "pulls": "787.6K",
+      "pulls": "790.3K",
       "variants": [
         {
           "tag": "medllama2:7b",
@@ -4170,7 +4170,7 @@
       "param_sizes": [
         "671b"
       ],
-      "pulls": "784.5K",
+      "pulls": "785.1K",
       "variants": [
         {
           "tag": "deepseek-v3.1:671b",
@@ -4190,7 +4190,7 @@
       "param_sizes": [
         "1.1b"
       ],
-      "pulls": "780.8K",
+      "pulls": "781.3K",
       "variants": [
         {
           "tag": "tinydolphin:1.1b",
@@ -4211,7 +4211,7 @@
       "param_sizes": [
         "4b"
       ],
-      "pulls": "770.8K",
+      "pulls": "771.5K",
       "variants": [
         {
           "tag": "nemotron-mini:4b",
@@ -4232,7 +4232,7 @@
       "param_sizes": [
         "3b"
       ],
-      "pulls": "756.9K",
+      "pulls": "758.2K",
       "variants": [
         {
           "tag": "deepseek-ocr:3b",
@@ -4252,7 +4252,7 @@
       "param_sizes": [
         "9b"
       ],
-      "pulls": "743K",
+      "pulls": "743.7K",
       "variants": [
         {
           "tag": "codegeex4:9b",
@@ -4273,7 +4273,7 @@
         "1.5b",
         "8b"
       ],
-      "pulls": "727.6K",
+      "pulls": "728.1K",
       "variants": [
         {
           "tag": "opencoder:1.5b",
@@ -4298,7 +4298,7 @@
       "param_sizes": [
         "13b"
       ],
-      "pulls": "694.9K",
+      "pulls": "695.4K",
       "variants": [
         {
           "tag": "wizardlm-uncensored:13b",
@@ -4319,7 +4319,7 @@
       "param_sizes": [
         "70b"
       ],
-      "pulls": "674.1K",
+      "pulls": "674.6K",
       "variants": [
         {
           "tag": "nemotron:70b",
@@ -4340,7 +4340,7 @@
         "7.8b",
         "32b"
       ],
-      "pulls": "659.2K",
+      "pulls": "659.9K",
       "variants": [
         {
           "tag": "exaone3.5:2.4b",
@@ -4369,7 +4369,7 @@
       "param_sizes": [
         "70b"
       ],
-      "pulls": "658.2K",
+      "pulls": "658.6K",
       "variants": [
         {
           "tag": "reflection:70b",
@@ -4389,7 +4389,7 @@
       "param_sizes": [
         "13b"
       ],
-      "pulls": "645.4K",
+      "pulls": "646.1K",
       "variants": [
         {
           "tag": "codeup:13b",
@@ -4412,7 +4412,7 @@
       "param_sizes": [
         "80b"
       ],
-      "pulls": "643.5K",
+      "pulls": "643.9K",
       "variants": [
         {
           "tag": "qwen3-next:80b",
@@ -4434,7 +4434,7 @@
       "param_sizes": [
         "72b"
       ],
-      "pulls": "638.8K",
+      "pulls": "639.5K",
       "variants": [
         {
           "tag": "athene-v2:72b",
@@ -4454,7 +4454,7 @@
       "param_sizes": [
         "8x7b"
       ],
-      "pulls": "635.2K",
+      "pulls": "635.6K",
       "variants": [
         {
           "tag": "nous-hermes2-mixtral:8x7b",
@@ -4480,7 +4480,7 @@
         "122b",
         "397b"
       ],
-      "pulls": "625.6K",
+      "pulls": "628.3K",
       "variants": [
         {
           "tag": "ornith-1.5:9b",
@@ -4516,7 +4516,7 @@
       "param_sizes": [
         "3.8b"
       ],
-      "pulls": "616.8K",
+      "pulls": "617.2K",
       "variants": [
         {
           "tag": "nuextract:3.8b",
@@ -4535,7 +4535,7 @@
       "param_sizes": [
         "13b"
       ],
-      "pulls": "615.5K",
+      "pulls": "616K",
       "variants": [
         {
           "tag": "everythinglm:13b",
@@ -4554,7 +4554,7 @@
       "param_sizes": [
         "120b"
       ],
-      "pulls": "613.4K",
+      "pulls": "613.8K",
       "variants": [
         {
           "tag": "megadolphin:120b",
@@ -4573,7 +4573,7 @@
       "param_sizes": [
         "7b"
       ],
-      "pulls": "610.8K",
+      "pulls": "611.3K",
       "variants": [
         {
           "tag": "mathstral:7b",
@@ -4587,25 +4587,6 @@
       ]
     },
     {
-      "identifier": "solar-pro",
-      "description": "Solar Pro Preview: an advanced large language model (LLM) with 22 billion parameters designed to fit into a single GPU",
-      "capabilities": [],
-      "param_sizes": [
-        "22b"
-      ],
-      "pulls": "606K",
-      "variants": [
-        {
-          "tag": "solar-pro:22b",
-          "param_size": "22b",
-          "required_gb": 14.2
-        }
-      ],
-      "purposes": [
-        "general"
-      ]
-    },
-    {
       "identifier": "inkling-2-mini",
       "description": "Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
       "capabilities": [
@@ -4614,7 +4595,7 @@
         "thinking"
       ],
       "param_sizes": [],
-      "pulls": "601.8K",
+      "pulls": "611.1K",
       "variants": [
         {
           "tag": "inkling-2-mini",
@@ -4629,13 +4610,32 @@
       ]
     },
     {
+      "identifier": "solar-pro",
+      "description": "Solar Pro Preview: an advanced large language model (LLM) with 22 billion parameters designed to fit into a single GPU",
+      "capabilities": [],
+      "param_sizes": [
+        "22b"
+      ],
+      "pulls": "606.5K",
+      "variants": [
+        {
+          "tag": "solar-pro:22b",
+          "param_size": "22b",
+          "required_gb": 14.2
+        }
+      ],
+      "purposes": [
+        "general"
+      ]
+    },
+    {
       "identifier": "magicoder",
       "description": "🎩 Magicoder is a family of 7B parameter models trained on 75K synthetic instruction data using OSS-Instruct, a novel approach to enlightening LLMs with open-source code snippets.",
       "capabilities": [],
       "param_sizes": [
         "7b"
       ],
-      "pulls": "601.5K",
+      "pulls": "602K",
       "variants": [
         {
           "tag": "magicoder:7b",
@@ -4655,7 +4655,7 @@
       "param_sizes": [
         "3b"
       ],
-      "pulls": "589.4K",
+      "pulls": "589.8K",
       "variants": [
         {
           "tag": "stablelm-zephyr:3b",
@@ -4674,7 +4674,7 @@
       "param_sizes": [
         "7b"
       ],
-      "pulls": "588.8K",
+      "pulls": "589.2K",
       "variants": [
         {
           "tag": "notus:7b",
@@ -4693,7 +4693,7 @@
       "param_sizes": [
         "11b"
       ],
-      "pulls": "584.5K",
+      "pulls": "584.9K",
       "variants": [
         {
           "tag": "falcon2:11b",
@@ -4712,7 +4712,7 @@
       "param_sizes": [
         "8x7b"
       ],
-      "pulls": "583.6K",
+      "pulls": "584.1K",
       "variants": [
         {
           "tag": "notux:8x7b",
@@ -4731,7 +4731,7 @@
       "param_sizes": [
         "7b"
       ],
-      "pulls": "580.5K",
+      "pulls": "581.6K",
       "variants": [
         {
           "tag": "bespoke-minicheck:7b",
@@ -4753,7 +4753,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "575.4K",
+      "pulls": "576.2K",
       "variants": [
         {
           "tag": "minimax-m3",
@@ -4769,26 +4769,6 @@
       ]
     },
     {
-      "identifier": "duckdb-nsql",
-      "description": "7B parameter text-to-SQL model made by MotherDuck and Numbers Station.",
-      "capabilities": [],
-      "param_sizes": [
-        "7b"
-      ],
-      "pulls": "573.2K",
-      "variants": [
-        {
-          "tag": "duckdb-nsql:7b",
-          "param_size": "7b",
-          "required_gb": 5.2
-        }
-      ],
-      "purposes": [
-        "coding",
-        "general"
-      ]
-    },
-    {
       "identifier": "deepseek-v4-pro",
       "description": "DeepSeek-V4-Pro is a frontier Mixture-of-Experts model with a large context window and three reasoning modes.",
       "capabilities": [
@@ -4797,7 +4777,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "572.9K",
+      "pulls": "575.3K",
       "variants": [
         {
           "tag": "deepseek-v4-pro",
@@ -4811,6 +4791,26 @@
       ]
     },
     {
+      "identifier": "duckdb-nsql",
+      "description": "7B parameter text-to-SQL model made by MotherDuck and Numbers Station.",
+      "capabilities": [],
+      "param_sizes": [
+        "7b"
+      ],
+      "pulls": "573.7K",
+      "variants": [
+        {
+          "tag": "duckdb-nsql:7b",
+          "param_size": "7b",
+          "required_gb": 5.2
+        }
+      ],
+      "purposes": [
+        "coding",
+        "general"
+      ]
+    },
+    {
       "identifier": "firefunction-v2",
       "description": "An open weights function calling model based on Llama 3, competitive with GPT-4o function calling capabilities.",
       "capabilities": [
@@ -4819,7 +4819,7 @@
       "param_sizes": [
         "70b"
       ],
-      "pulls": "567.9K",
+      "pulls": "568.3K",
       "variants": [
         {
           "tag": "firefunction-v2:70b",
@@ -4838,7 +4838,7 @@
       "param_sizes": [
         "7b"
       ],
-      "pulls": "566.5K",
+      "pulls": "566.9K",
       "variants": [
         {
           "tag": "mistrallite:7b",
@@ -4859,7 +4859,7 @@
       "param_sizes": [
         "8b"
       ],
-      "pulls": "563.1K",
+      "pulls": "563.8K",
       "variants": [
         {
           "tag": "rnj-1:8b",
@@ -4879,7 +4879,7 @@
       "param_sizes": [
         "13b"
       ],
-      "pulls": "559.5K",
+      "pulls": "559.9K",
       "variants": [
         {
           "tag": "wizard-vicuna:13b",
@@ -4901,7 +4901,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "556.9K",
+      "pulls": "558.8K",
       "variants": [
         {
           "tag": "kimi-k2.6",
@@ -4917,26 +4917,6 @@
       ]
     },
     {
-      "identifier": "open-orca-platypus2",
-      "description": "Merge of the Open Orca OpenChat model and the Garage-bAInd Platypus 2 model. Designed for chat and code generation.",
-      "capabilities": [],
-      "param_sizes": [
-        "13b"
-      ],
-      "pulls": "552K",
-      "variants": [
-        {
-          "tag": "open-orca-platypus2:13b",
-          "param_size": "13b",
-          "required_gb": 8.8
-        }
-      ],
-      "purposes": [
-        "coding",
-        "general"
-      ]
-    },
-    {
       "identifier": "muse-glimmer",
       "description": "Meta's latest open model built for always-on local agents. 30B parameters, licensed under Apache 2.0 and runs on a single GPU — tuned for tool use, long tasks, and failure recovery.",
       "capabilities": [
@@ -4947,7 +4927,7 @@
       "param_sizes": [
         "30b"
       ],
-      "pulls": "550.5K",
+      "pulls": "554.3K",
       "variants": [
         {
           "tag": "muse-glimmer:30b",
@@ -4962,13 +4942,33 @@
       ]
     },
     {
+      "identifier": "open-orca-platypus2",
+      "description": "Merge of the Open Orca OpenChat model and the Garage-bAInd Platypus 2 model. Designed for chat and code generation.",
+      "capabilities": [],
+      "param_sizes": [
+        "13b"
+      ],
+      "pulls": "552.4K",
+      "variants": [
+        {
+          "tag": "open-orca-platypus2:13b",
+          "param_size": "13b",
+          "required_gb": 8.8
+        }
+      ],
+      "purposes": [
+        "coding",
+        "general"
+      ]
+    },
+    {
       "identifier": "codebooga",
       "description": "A high-performing code instruct model created by merging two existing code models.",
       "capabilities": [],
       "param_sizes": [
         "34b"
       ],
-      "pulls": "547.4K",
+      "pulls": "548.1K",
       "variants": [
         {
           "tag": "codebooga:34b",
@@ -4986,7 +4986,7 @@
       "description": "Snowflake's frontier embedding model. Arctic Embed 2.0 adds multilingual support without sacrificing English performance or scalability. embedding 568m",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "540.6K",
+      "pulls": "541.6K",
       "variants": [
         {
           "tag": "snowflake-arctic-embed2",
@@ -5003,7 +5003,7 @@
       "description": "A language model created by combining two fine-tuned Llama 2 70B models into one.",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "540.2K",
+      "pulls": "540.9K",
       "variants": [
         {
           "tag": "goliath",
@@ -5025,7 +5025,7 @@
         "4b",
         "27b"
       ],
-      "pulls": "539.1K",
+      "pulls": "540.3K",
       "variants": [
         {
           "tag": "medgemma:4b",
@@ -5052,7 +5052,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "525.4K",
+      "pulls": "526.5K",
       "variants": [
         {
           "tag": "glm-5.3",
@@ -5077,7 +5077,7 @@
         "7b",
         "32b"
       ],
-      "pulls": "521.5K",
+      "pulls": "522.6K",
       "variants": [
         {
           "tag": "olmo-3:7b",
@@ -5105,7 +5105,7 @@
         "2b",
         "8b"
       ],
-      "pulls": "506.6K",
+      "pulls": "507K",
       "variants": [
         {
           "tag": "granite3.2:2b",
@@ -5127,7 +5127,7 @@
       "description": "The IBM Granite Embedding 30M and 278M models models are text-only dense biencoder embedding models, with 30M available in English only and 278M serving multilingual use cases. embedding 30m 278m",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "480.3K",
+      "pulls": "481.5K",
       "variants": [
         {
           "tag": "granite-embedding",
@@ -5150,7 +5150,7 @@
         "8b",
         "24b"
       ],
-      "pulls": "471.4K",
+      "pulls": "474.2K",
       "variants": [
         {
           "tag": "lfm2.5:8b",
@@ -5179,7 +5179,7 @@
       "param_sizes": [
         "128b"
       ],
-      "pulls": "464.1K",
+      "pulls": "464.9K",
       "variants": [
         {
           "tag": "mistral-medium-3.5:128b",
@@ -5203,7 +5203,7 @@
         "8b",
         "20b"
       ],
-      "pulls": "461.7K",
+      "pulls": "462.1K",
       "variants": [
         {
           "tag": "sailor2:1b",
@@ -5234,7 +5234,7 @@
       "param_sizes": [
         "123b"
       ],
-      "pulls": "454.1K",
+      "pulls": "457.3K",
       "variants": [
         {
           "tag": "devstral-2:123b",
@@ -5255,7 +5255,7 @@
         "70b",
         "671b"
       ],
-      "pulls": "452.6K",
+      "pulls": "452.9K",
       "variants": [
         {
           "tag": "r1-1776:70b",
@@ -5281,7 +5281,7 @@
         "8b",
         "70b"
       ],
-      "pulls": "448.7K",
+      "pulls": "448.9K",
       "variants": [
         {
           "tag": "tulu3:8b",
@@ -5308,7 +5308,7 @@
         "8b",
         "30b"
       ],
-      "pulls": "430.3K",
+      "pulls": "434.6K",
       "variants": [
         {
           "tag": "granite4.2:3b",
@@ -5341,7 +5341,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "411.5K",
+      "pulls": "419.8K",
       "variants": [
         {
           "tag": "deepseek-v4.1-flash",
@@ -5356,25 +5356,6 @@
       ]
     },
     {
-      "identifier": "dbrx",
-      "description": "DBRX is an open, general-purpose LLM created by Databricks.",
-      "capabilities": [],
-      "param_sizes": [
-        "132b"
-      ],
-      "pulls": "407K",
-      "variants": [
-        {
-          "tag": "dbrx:132b",
-          "param_size": "132b",
-          "required_gb": 80.2
-        }
-      ],
-      "purposes": [
-        "general"
-      ]
-    },
-    {
       "identifier": "glm-5.2",
       "description": "GLM-5.2 is Z.ai’s flagship model for the era of long-horizon tasks.",
       "capabilities": [
@@ -5383,7 +5364,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "406.8K",
+      "pulls": "407.5K",
       "variants": [
         {
           "tag": "glm-5.2",
@@ -5397,6 +5378,25 @@
       ]
     },
     {
+      "identifier": "dbrx",
+      "description": "DBRX is an open, general-purpose LLM created by Databricks.",
+      "capabilities": [],
+      "param_sizes": [
+        "132b"
+      ],
+      "pulls": "407.5K",
+      "variants": [
+        {
+          "tag": "dbrx:132b",
+          "param_size": "132b",
+          "required_gb": 80.2
+        }
+      ],
+      "purposes": [
+        "general"
+      ]
+    },
+    {
       "identifier": "command-r7b",
       "description": "The smallest model in Cohere's R series delivers top-tier speed, efficiency, and quality to build powerful AI applications on commodity GPUs and edge devices.",
       "capabilities": [
@@ -5405,7 +5405,7 @@
       "param_sizes": [
         "7b"
       ],
-      "pulls": "381.6K",
+      "pulls": "382.4K",
       "variants": [
         {
           "tag": "command-r7b:7b",
@@ -5424,7 +5424,7 @@
       "param_sizes": [
         "40b"
       ],
-      "pulls": "381.1K",
+      "pulls": "381.9K",
       "variants": [
         {
           "tag": "alfred:40b",
@@ -5437,6 +5437,23 @@
       ]
     },
     {
+      "identifier": "embeddinggemma-2",
+      "description": "EmbeddingGemma 2 is a multimodal embedding model from Google built on the Gemma 4 architecture. vision embedding audio 270m 440m 570m 740m",
+      "capabilities": [],
+      "param_sizes": [],
+      "pulls": "375.7K",
+      "variants": [
+        {
+          "tag": "embeddinggemma-2",
+          "param_size": "default",
+          "required_gb": 4.0
+        }
+      ],
+      "purposes": [
+        "embedding"
+      ]
+    },
+    {
       "identifier": "granite3-guardian",
       "description": "The IBM Granite Guardian 3.0 2B and 8B models are designed to detect risks in prompts and/or responses.",
       "capabilities": [],
@@ -5444,7 +5461,7 @@
         "2b",
         "8b"
       ],
-      "pulls": "373.2K",
+      "pulls": "373.5K",
       "variants": [
         {
           "tag": "granite3-guardian:2b",
@@ -5462,30 +5479,13 @@
       ]
     },
     {
-      "identifier": "embeddinggemma-2",
-      "description": "EmbeddingGemma 2 is a multimodal embedding model from Google built on the Gemma 4 architecture. vision embedding audio 270m 440m 570m 740m",
-      "capabilities": [],
-      "param_sizes": [],
-      "pulls": "370.6K",
-      "variants": [
-        {
-          "tag": "embeddinggemma-2",
-          "param_size": "default",
-          "required_gb": 4.0
-        }
-      ],
-      "purposes": [
-        "embedding"
-      ]
-    },
-    {
       "identifier": "phi4-mini-reasoning",
       "description": "Phi 4 mini reasoning is a lightweight open model that balances efficiency with advanced reasoning ability.",
       "capabilities": [],
       "param_sizes": [
         "3.8b"
       ],
-      "pulls": "351.4K",
+      "pulls": "351.7K",
       "variants": [
         {
           "tag": "phi4-mini-reasoning:3.8b",
@@ -5507,7 +5507,7 @@
         "thinking"
       ],
       "param_sizes": [],
-      "pulls": "349.8K",
+      "pulls": "350.7K",
       "variants": [
         {
           "tag": "qwen3.8-flash-next",
@@ -5531,7 +5531,7 @@
       "param_sizes": [
         "32b"
       ],
-      "pulls": "344.9K",
+      "pulls": "345.7K",
       "variants": [
         {
           "tag": "olmo-3.1:32b",
@@ -5551,7 +5551,7 @@
       "param_sizes": [
         "236b"
       ],
-      "pulls": "333.2K",
+      "pulls": "333.7K",
       "variants": [
         {
           "tag": "deepseek-v2.5:236b",
@@ -5569,7 +5569,7 @@
       "description": "Embedding model from BAAI mapping texts to vectors. embedding 335m",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "327.9K",
+      "pulls": "328.4K",
       "variants": [
         {
           "tag": "bge-large",
@@ -5595,7 +5595,7 @@
         "9b",
         "27b"
       ],
-      "pulls": "319.4K",
+      "pulls": "323.4K",
       "variants": [
         {
           "tag": "bonsai-2:2b",
@@ -5631,7 +5631,7 @@
       "param_sizes": [
         "3b"
       ],
-      "pulls": "294.5K",
+      "pulls": "294.7K",
       "variants": [
         {
           "tag": "smallthinker:3b",
@@ -5654,7 +5654,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "288.8K",
+      "pulls": "290.9K",
       "variants": [
         {
           "tag": "glm-5.3-flash",
@@ -5679,7 +5679,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "287.7K",
+      "pulls": "288.5K",
       "variants": [
         {
           "tag": "kimi-k2.7-code",
@@ -5705,7 +5705,7 @@
       "param_sizes": [
         "9b"
       ],
-      "pulls": "271.8K",
+      "pulls": "276.7K",
       "variants": [
         {
           "tag": "mimo-v2.6:9b",
@@ -5729,7 +5729,7 @@
       "param_sizes": [
         "111b"
       ],
-      "pulls": "270K",
+      "pulls": "270.5K",
       "variants": [
         {
           "tag": "command-a:111b",
@@ -5750,7 +5750,7 @@
       "param_sizes": [
         "4b"
       ],
-      "pulls": "269.4K",
+      "pulls": "270.3K",
       "variants": [
         {
           "tag": "medgemma1.5:4b",
@@ -5770,29 +5770,12 @@
       "param_sizes": [
         "671b"
       ],
-      "pulls": "267.9K",
+      "pulls": "268.3K",
       "variants": [
         {
           "tag": "cogito-2.1:671b",
           "param_size": "671b",
           "required_gb": 403.6
-        }
-      ],
-      "purposes": [
-        "general"
-      ]
-    },
-    {
-      "identifier": "functiongemma",
-      "description": "FunctionGemma is a specialized version of Google's Gemma 3 270M model fine-tuned explicitly for function calling. tools 270m",
-      "capabilities": [],
-      "param_sizes": [],
-      "pulls": "257.8K",
-      "variants": [
-        {
-          "tag": "functiongemma",
-          "param_size": "default",
-          "required_gb": 4.0
         }
       ],
       "purposes": [
@@ -5809,7 +5792,7 @@
         "0.8b",
         "4b"
       ],
-      "pulls": "257.5K",
+      "pulls": "259.9K",
       "variants": [
         {
           "tag": "tev1:0.8b",
@@ -5828,6 +5811,23 @@
       ]
     },
     {
+      "identifier": "functiongemma",
+      "description": "FunctionGemma is a specialized version of Google's Gemma 3 270M model fine-tuned explicitly for function calling. tools 270m",
+      "capabilities": [],
+      "param_sizes": [],
+      "pulls": "258.8K",
+      "variants": [
+        {
+          "tag": "functiongemma",
+          "param_size": "default",
+          "required_gb": 4.0
+        }
+      ],
+      "purposes": [
+        "general"
+      ]
+    },
+    {
       "identifier": "d3",
       "description": "Turn text, structured data, and images into scored choices, yes/no answers, and ratings. vision decision",
       "capabilities": [],
@@ -5837,7 +5837,7 @@
         "9b",
         "27b"
       ],
-      "pulls": "253.2K",
+      "pulls": "257.1K",
       "variants": [
         {
           "tag": "d3:2b",
@@ -5871,7 +5871,7 @@
       "param_sizes": [
         "7b"
       ],
-      "pulls": "244.9K",
+      "pulls": "245.1K",
       "variants": [
         {
           "tag": "marco-o1:7b",
@@ -5894,7 +5894,7 @@
       "param_sizes": [
         "65b"
       ],
-      "pulls": "241K",
+      "pulls": "243K",
       "variants": [
         {
           "tag": "ripple-preview:65b",
@@ -5916,7 +5916,7 @@
         "thinking"
       ],
       "param_sizes": [],
-      "pulls": "233.1K",
+      "pulls": "234.2K",
       "variants": [
         {
           "tag": "laguna-s-2.1",
@@ -5938,7 +5938,7 @@
       "param_sizes": [
         "7b"
       ],
-      "pulls": "227.2K",
+      "pulls": "227.4K",
       "variants": [
         {
           "tag": "command-r7b-arabic:7b",
@@ -5960,7 +5960,7 @@
       "param_sizes": [
         "30b"
       ],
-      "pulls": "221.2K",
+      "pulls": "223.1K",
       "variants": [
         {
           "tag": "nemotron-cascade-2:30b",
@@ -5978,7 +5978,7 @@
       "description": "Phonon is Gradium’s text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps.",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "218.7K",
+      "pulls": "220.4K",
       "variants": [
         {
           "tag": "phonon",
@@ -5998,7 +5998,7 @@
         "thinking"
       ],
       "param_sizes": [],
-      "pulls": "200.4K",
+      "pulls": "201.4K",
       "variants": [
         {
           "tag": "laguna-xs-2.1",
@@ -6023,7 +6023,7 @@
         "20b",
         "120b"
       ],
-      "pulls": "198.8K",
+      "pulls": "199.1K",
       "variants": [
         {
           "tag": "gpt-oss-safeguard:20b",
@@ -6050,7 +6050,7 @@
       "param_sizes": [
         "27b"
       ],
-      "pulls": "195.2K",
+      "pulls": "197.9K",
       "variants": [
         {
           "tag": "clef:27b",
@@ -6072,7 +6072,7 @@
       "param_sizes": [
         "1.7b"
       ],
-      "pulls": "190.1K",
+      "pulls": "193.2K",
       "variants": [
         {
           "tag": "lfm3:1.7b",
@@ -6094,7 +6094,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "178.2K",
+      "pulls": "179K",
       "variants": [
         {
           "tag": "nemotron-3-ultra",
@@ -6115,7 +6115,7 @@
         "2b",
         "3b"
       ],
-      "pulls": "166.9K",
+      "pulls": "168.5K",
       "variants": [
         {
           "tag": "d1:2b",
@@ -6133,33 +6133,11 @@
       ]
     },
     {
-      "identifier": "nimble",
-      "description": "A 9B decision model from Bespoke Labs for fast, typed classification. tools decision",
-      "capabilities": [
-        "thinking"
-      ],
-      "param_sizes": [
-        "9b"
-      ],
-      "pulls": "164.3K",
-      "variants": [
-        {
-          "tag": "nimble:9b",
-          "param_size": "9b",
-          "required_gb": 6.4
-        }
-      ],
-      "purposes": [
-        "general",
-        "reasoning"
-      ]
-    },
-    {
       "identifier": "nemotron-3.5-bolt",
       "description": "Nemotron 3.5 Bolt is NVIDIA’s compact vision-language model for local coding, reasoning, and tool use. vision tools thinking audio e2b e4b",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "163.5K",
+      "pulls": "167.8K",
       "variants": [
         {
           "tag": "nemotron-3.5-bolt",
@@ -6174,6 +6152,28 @@
       ]
     },
     {
+      "identifier": "nimble",
+      "description": "A 9B decision model from Bespoke Labs for fast, typed classification. tools decision",
+      "capabilities": [
+        "thinking"
+      ],
+      "param_sizes": [
+        "9b"
+      ],
+      "pulls": "166K",
+      "variants": [
+        {
+          "tag": "nimble:9b",
+          "param_size": "9b",
+          "required_gb": 6.4
+        }
+      ],
+      "purposes": [
+        "general",
+        "reasoning"
+      ]
+    },
+    {
       "identifier": "flint",
       "description": "Flint is a 39.8 billion-parameter mixture-of-experts model from Recursive, built for coding agents.",
       "capabilities": [
@@ -6183,7 +6183,7 @@
       "param_sizes": [
         "40b"
       ],
-      "pulls": "161.7K",
+      "pulls": "163.4K",
       "variants": [
         {
           "tag": "flint:40b",
@@ -6204,7 +6204,7 @@
       "param_sizes": [
         "2b"
       ],
-      "pulls": "157.4K",
+      "pulls": "158.3K",
       "variants": [
         {
           "tag": "strands-decider:2b",
@@ -6223,7 +6223,7 @@
       "param_sizes": [
         "9b"
       ],
-      "pulls": "154.8K",
+      "pulls": "156.4K",
       "variants": [
         {
           "tag": "clef-flash:9b",
@@ -6245,7 +6245,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "144.8K",
+      "pulls": "145.7K",
       "variants": [
         {
           "tag": "kimi-k3",
@@ -6268,7 +6268,7 @@
       "param_sizes": [
         "1b"
       ],
-      "pulls": "142.1K",
+      "pulls": "143.4K",
       "variants": [
         {
           "tag": "minicpm-v4.6:1b",
@@ -6289,7 +6289,7 @@
         "9b",
         "35b"
       ],
-      "pulls": "136.3K",
+      "pulls": "138.3K",
       "variants": [
         {
           "tag": "autotrust-jev:9b",
@@ -6313,7 +6313,7 @@
       "param_sizes": [
         "2b"
       ],
-      "pulls": "135.2K",
+      "pulls": "136.8K",
       "variants": [
         {
           "tag": "d1-omni:2b",
@@ -6335,7 +6335,7 @@
         "4b",
         "8b"
       ],
-      "pulls": "133.6K",
+      "pulls": "136.3K",
       "variants": [
         {
           "tag": "molmo3:4b",
@@ -6365,7 +6365,7 @@
       "param_sizes": [
         "2b"
       ],
-      "pulls": "131.5K",
+      "pulls": "133.3K",
       "variants": [
         {
           "tag": "lfm3-omni:2b",
@@ -6387,7 +6387,7 @@
         "thinking"
       ],
       "param_sizes": [],
-      "pulls": "119.6K",
+      "pulls": "120.5K",
       "variants": [
         {
           "tag": "north-mini-code-1.0",
@@ -6412,7 +6412,7 @@
       "param_sizes": [
         "2b"
       ],
-      "pulls": "111.3K",
+      "pulls": "112.9K",
       "variants": [
         {
           "tag": "lfm3-vl:2b",
@@ -6435,7 +6435,7 @@
       "param_sizes": [
         "8b"
       ],
-      "pulls": "109.1K",
+      "pulls": "110.2K",
       "variants": [
         {
           "tag": "minicpm-v4.5:8b",
@@ -6457,7 +6457,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "97.7K",
+      "pulls": "98.5K",
       "variants": [
         {
           "tag": "beam",
@@ -6478,7 +6478,7 @@
       "param_sizes": [
         "27b"
       ],
-      "pulls": "95.7K",
+      "pulls": "96.7K",
       "variants": [
         {
           "tag": "pplx-decider:27b",
@@ -6497,7 +6497,7 @@
       "param_sizes": [
         "4b"
       ],
-      "pulls": "94.2K",
+      "pulls": "95.6K",
       "variants": [
         {
           "tag": "pplx-decider-flash:4b",
@@ -6520,7 +6520,7 @@
       "param_sizes": [
         "2b"
       ],
-      "pulls": "93.8K",
+      "pulls": "95.2K",
       "variants": [
         {
           "tag": "lfm3-audio:2b",
@@ -6545,7 +6545,7 @@
       "param_sizes": [
         "120b"
       ],
-      "pulls": "84.3K",
+      "pulls": "86K",
       "variants": [
         {
           "tag": "nemotron-3.5-super:120b",
@@ -6567,7 +6567,7 @@
       "param_sizes": [
         "26b"
       ],
-      "pulls": "81.5K",
+      "pulls": "85.4K",
       "variants": [
         {
           "tag": "medgemma2:26b",
@@ -6584,7 +6584,7 @@
       "description": "Kev scores answers to structured questions about a supplied text state in a single forward pass. decision",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "81K",
+      "pulls": "82.6K",
       "variants": [
         {
           "tag": "kev",
@@ -6597,11 +6597,37 @@
       ]
     },
     {
+      "identifier": "muse-glimmer-1.5",
+      "description": "Meta's open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
+      "capabilities": [
+        "vision",
+        "tools",
+        "thinking"
+      ],
+      "param_sizes": [
+        "30b"
+      ],
+      "pulls": "80.6K",
+      "variants": [
+        {
+          "tag": "muse-glimmer-1.5:30b",
+          "param_size": "30b",
+          "required_gb": 19.0
+        }
+      ],
+      "purposes": [
+        "coding",
+        "general",
+        "reasoning",
+        "vision"
+      ]
+    },
+    {
       "identifier": "laya",
       "description": "Laya is a 421M decision model from Convai Innovations, fine-tuned from ModernBERT-large. embedding decision",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "79.4K",
+      "pulls": "80.6K",
       "variants": [
         {
           "tag": "laya",
@@ -6623,7 +6649,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "76.5K",
+      "pulls": "77.4K",
       "variants": [
         {
           "tag": "minimax-m3.1-flash",
@@ -6648,7 +6674,7 @@
       "param_sizes": [
         "8b"
       ],
-      "pulls": "75K",
+      "pulls": "75.9K",
       "variants": [
         {
           "tag": "granite4.1-guardian:8b",
@@ -6671,7 +6697,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "71.7K",
+      "pulls": "73.1K",
       "variants": [
         {
           "tag": "glm-5.4",
@@ -6693,7 +6719,7 @@
         "thinking"
       ],
       "param_sizes": [],
-      "pulls": "71.2K",
+      "pulls": "71.9K",
       "variants": [
         {
           "tag": "laguna-xs.2",
@@ -6716,7 +6742,7 @@
       "param_sizes": [
         "9b"
       ],
-      "pulls": "66.7K",
+      "pulls": "68K",
       "variants": [
         {
           "tag": "nimble-v3:9b",
@@ -6730,32 +6756,6 @@
       ]
     },
     {
-      "identifier": "muse-glimmer-1.5",
-      "description": "Meta's open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
-      "capabilities": [
-        "vision",
-        "tools",
-        "thinking"
-      ],
-      "param_sizes": [
-        "30b"
-      ],
-      "pulls": "61K",
-      "variants": [
-        {
-          "tag": "muse-glimmer-1.5:30b",
-          "param_size": "30b",
-          "required_gb": 19.0
-        }
-      ],
-      "purposes": [
-        "coding",
-        "general",
-        "reasoning",
-        "vision"
-      ]
-    },
-    {
       "identifier": "kimi-k3.1-pro",
       "description": "Kimi K3.1 Pro is an open-weight, natively multimodal agentic model and our most capable 3T-class model to date, with a 1M-token context window and major gains in coding, 3D creation, financial research, and factual accuracy.",
       "capabilities": [
@@ -6765,7 +6765,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "60.6K",
+      "pulls": "61.9K",
       "variants": [
         {
           "tag": "kimi-k3.1-pro",
@@ -6790,7 +6790,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "57.4K",
+      "pulls": "58.4K",
       "variants": [
         {
           "tag": "mistral-large-4",
@@ -6812,7 +6812,7 @@
         "thinking"
       ],
       "param_sizes": [],
-      "pulls": "45.4K",
+      "pulls": "47.9K",
       "variants": [
         {
           "tag": "flint-1.1",
@@ -6836,7 +6836,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "41K",
+      "pulls": "41.8K",
       "variants": [
         {
           "tag": "muse-spark-open",
@@ -6858,7 +6858,7 @@
       "param_sizes": [
         "8b"
       ],
-      "pulls": "35.6K",
+      "pulls": "37.9K",
       "variants": [
         {
           "tag": "nemotron-3.5-decision:8b",
@@ -6880,7 +6880,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "30K",
+      "pulls": "31.9K",
       "variants": [
         {
           "tag": "inkling-2-small",
@@ -6905,7 +6905,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "27.8K",
+      "pulls": "28.7K",
       "variants": [
         {
           "tag": "mimo-v2.6-flash",
@@ -6929,7 +6929,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "26.3K",
+      "pulls": "27.1K",
       "variants": [
         {
           "tag": "mimo-v2.6-pro",
@@ -6953,7 +6953,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "20.7K",
+      "pulls": "21.5K",
       "variants": [
         {
           "tag": "hy4",
@@ -6969,18 +6969,17 @@
       ]
     },
     {
-      "identifier": "ergo",
-      "description": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
+      "identifier": "mistral-5-nano",
+      "description": "Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
       "capabilities": [
         "tools",
-        "thinking",
-        "cloud"
+        "thinking"
       ],
       "param_sizes": [],
-      "pulls": "16.6K",
+      "pulls": "20.5K",
       "variants": [
         {
-          "tag": "ergo",
+          "tag": "mistral-5-nano",
           "param_size": "default",
           "required_gb": 4.0
         }
@@ -6997,7 +6996,7 @@
         "cloud"
       ],
       "param_sizes": [],
-      "pulls": "16.1K",
+      "pulls": "19.6K",
       "variants": [
         {
           "tag": "clef-2",
@@ -7021,7 +7020,7 @@
         "9b",
         "27b"
       ],
-      "pulls": "14.7K",
+      "pulls": "18.9K",
       "variants": [
         {
           "tag": "molmoweb2:2b",
@@ -7050,17 +7049,18 @@
       ]
     },
     {
-      "identifier": "mistral-5-nano",
-      "description": "Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
+      "identifier": "ergo",
+      "description": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
       "capabilities": [
         "tools",
-        "thinking"
+        "thinking",
+        "cloud"
       ],
       "param_sizes": [],
-      "pulls": "11.9K",
+      "pulls": "17.5K",
       "variants": [
         {
-          "tag": "mistral-5-nano",
+          "tag": "ergo",
           "param_size": "default",
           "required_gb": 4.0
         }
@@ -7072,10 +7072,10 @@
     },
     {
       "identifier": "embeddinggemma-biomed",
-      "description": "Google DeepMind’s open embedding model for medical text and images, built on EmbeddingGemma 2 and designed to run on hardware you control. vision embedding audio 740m 9,",
+      "description": "Google DeepMind’s open embedding model for medical text and images, built on EmbeddingGemma 2 and designed to run on hardware you control. vision embedding audio 740m",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "967",
+      "pulls": "12.4K",
       "variants": [
         {
           "tag": "embeddinggemma-biomed",
@@ -7089,10 +7089,10 @@
     },
     {
       "identifier": "d3.1-nano",
-      "description": "A 2.2B decision model from Semantic Router Labs that answers multiple-choice, yes-or-no and rating questions about text and images. vision decision 2b 8,",
+      "description": "A 2.2B decision model from Semantic Router Labs that answers multiple-choice, yes-or-no and rating questions about text and images. vision decision 2b 9,",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "145",
+      "pulls": "813",
       "variants": [
         {
           "tag": "d3.1-nano",
@@ -7106,10 +7106,10 @@
     },
     {
       "identifier": "mistral-5-flash",
-      "description": "Mistral's 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input. tools thinking 4,",
+      "description": "Mistral's 422B open-weight model for agentic and coding work, with 24.1B active parameters, a 1M-token context and text and image input. tools thinking 7,",
       "capabilities": [],
       "param_sizes": [],
-      "pulls": "912",
+      "pulls": "748",
       "variants": [
         {
           "tag": "mistral-5-flash",
