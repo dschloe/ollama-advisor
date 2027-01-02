@@ -1,12 +1,10 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "source": "live",
   "model_count": 287,
   "variant_count": 482,
   "diff": {
-    "added": [
-      "kimi-k3.2-flash"
-    ],
+    "added": [],
     "removed": []
   }
 }
